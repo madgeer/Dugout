@@ -1,0 +1,502 @@
+player,nation,pos,team,age,mp,starts,minutes,nineties,goals,assists,goals_assists,non_penalty_goals,pk_scored,pk_attempted,yellow_cards,red_cards,goals_per_90,assists_per_90,goals_assists_per_90
+Haitam Abaida,MAR,FW,Málaga,24,3,0,44,0.5,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Hamza Abdelkarim,EGY,FW,Barcelona,18,2,0,14,0.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Jones El-Abdellaoui,MAR,MFFW,Celta Vigo,20,4,2,160,1.8,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Abdel Abqar,MAR,DF,Getafe,27,4,1,204,2.3,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Karim Adeyemi,GER,FWMF,Barcelona,24,16,6,621,6.9,2,3,5,2,0,0,2,0,0.29,0.43,0.72
+David Affengruber,AUT,DF,Elche,25,3,3,270,3.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Julen Agirrezabala,ESP,GK,Racing Sant,25,15,15,1350,15.0,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Lucien Agoume,FRA,MF,Sevilla,24,15,15,1307,14.5,0,1,1,0,0,0,4,0,0.0,0.07,0.07
+Marc Aguado,ESP,MF,Elche,26,7,6,380,4.2,1,0,1,1,0,0,2,0,0.24,0.0,0.24
+Ilias Akhomach,MAR,MFFW,Villarreal,22,9,5,387,4.3,0,2,2,0,0,0,1,0,0.0,0.47,0.47
+Alexandre Alemão,BRA,FW,Rayo Vallecano,28,12,0,224,2.5,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Carles Aleñá,ESP,MF,Alavés,28,8,3,224,2.5,0,1,1,0,0,0,0,0,0.0,0.4,0.4
+Trent Alexander-Arnold,ENG,DF,Real Madrid,28,8,5,412,4.6,0,1,1,0,0,0,0,0,0.0,0.22,0.22
+Alfon,ESP,FW,Sevilla,27,5,0,70,0.8,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+André Almeida,POR,MF,Racing Sant,26,11,3,330,3.7,0,1,1,0,0,0,0,1,0.0,0.27,0.27
+Marcos Alonso,ESP,DF,Celta Vigo,35,12,11,919,10.2,0,0,0,0,0,0,4,1,0.0,0.0,0.0
+Adrià Altimira,ESP,DFMF,Dep. A Coruña,25,11,8,751,8.3,0,0,0,0,0,0,3,1,0.0,0.0,0.0
+Carlos Álvarez,ESP,MF,Levante,23,1,1,45,0.5,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Hugo Álvarez,ESP,FWMF,Celta Vigo,23,13,9,785,8.7,0,2,2,0,0,0,0,0,0.0,0.23,0.23
+Julián Álvarez,ARG,FW,Atlético Madrid,26,12,6,711,7.9,2,6,8,2,0,0,0,0,0.25,0.76,1.01
+Yeray Álvarez,ESP,DF,Athletic Club,31,8,6,498,5.5,0,1,1,0,0,0,1,0,0.0,0.18,0.18
+Lorenzo Amatucci,ITA,MF,Dep. A Coruña,22,13,11,1023,11.4,0,1,1,0,0,0,4,1,0.0,0.09,0.09
+Angeliño,ESP,DF,Dep. A Coruña,29,2,1,69,0.8,0,0,0,0,0,0,0,1,0.0,0.0,0.0
+Andrés Antañón,ESP,MFFW,Celta Vigo,19,5,4,273,3.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Jose Antonio,ESP,FW,Real Betis,19,3,0,42,0.5,1,0,1,1,0,0,0,0,2.14,0.0,2.14
+Antony,BRA,MFFW,Real Betis,26,14,10,859,9.5,1,1,2,1,0,0,0,0,0.1,0.1,0.21
+Jon Aramburu,VEN,DF,Real Sociedad,24,13,11,917,10.2,0,0,0,0,0,0,5,0,0.0,0.0,0.0
+Arana,ESP,FW,Racing Sant,26,4,1,63,0.7,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Jesús Areso,ESP,DF,Athletic Club,27,7,4,384,4.3,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Iñigo Arguibide,ESP,DF,Osasuna,21,11,8,664,7.4,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Jonathan Asp Jensen,DEN,MFFW,Dep. A Coruña,20,9,3,285,3.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Iago Aspas,ESP,FW,Celta Vigo,39,13,3,423,4.7,1,1,2,1,0,0,0,0,0.21,0.21,0.43
+Pierre-Emerick Aubameyang,GAB,FW,Dep. A Coruña,37,12,9,897,10.0,7,2,9,7,0,0,1,0,0.7,0.2,0.9
+Emil Audero,IDN,GK,Rayo Vallecano,29,10,10,900,10.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Adam Aznou,MAR,MFDF,Málaga,20,5,3,294,3.3,0,0,0,0,0,0,3,1,0.0,0.0,0.0
+Ivan Azón,ESP,FWMF,Getafe,23,11,6,518,5.8,1,1,2,1,0,0,1,0,0.17,0.17,0.35
+Álex Baena,ESP,MFFW,Atlético Madrid,25,16,12,1045,11.6,7,4,11,7,0,0,4,0,0.6,0.34,0.95
+Alejandro Balde,ESP,DF,Barcelona,23,3,0,103,1.1,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Iván Balliu,ALB,DF,Rayo Vallecano,34,8,4,346,3.8,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Enzo Bardeli,FRA,MF,Levante,25,9,5,497,5.5,1,1,2,1,0,0,0,0,0.18,0.18,0.36
+Kike Barja,ESP,MF,Osasuna,29,11,4,337,3.7,1,0,1,1,0,0,4,0,0.27,0.0,0.27
+Ander Barrenetxea,ESP,MF,Real Sociedad,24,11,8,621,6.9,2,2,4,2,0,0,0,0,0.29,0.29,0.58
+Pablo Barrios,ESP,MF,Atlético Madrid,23,13,12,868,9.6,0,1,1,0,0,0,0,0,0.0,0.1,0.1
+Marc Bartra,ESP,DF,Real Betis,35,11,9,806,9.0,3,0,3,3,0,0,1,0,0.33,0.0,0.33
+Matia Barzic,CRO,DF,Elche,22,2,0,24,0.3,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Augusto Batalla,ARG,GK,Rayo Vallecano,30,2,2,149,1.7,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Rafael Bauza,ESP,MF,Espanyol,21,8,4,315,3.5,0,1,1,0,0,0,2,0,0.0,0.29,0.29
+Luken Beitia,ESP,DF,Real Sociedad,22,3,3,270,3.0,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Rayane Belaid,ESP,DF,Rayo Vallecano,21,1,0,24,0.3,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Héctor Bellerín,ESP,DF,Real Betis,31,14,12,1074,11.9,0,2,2,0,0,0,3,0,0.0,0.17,0.17
+Jude Bellingham,ENG,MF,Real Madrid,23,15,14,1220,13.6,5,4,9,5,0,0,4,1,0.37,0.3,0.66
+Jeanuël Belocian,FRA,DF,Racing Sant,21,11,10,926,10.3,1,0,1,1,0,0,2,0,0.1,0.0,0.1
+Carlos Benavídez,URU,MF,Alavés,28,6,2,242,2.7,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Yuri Berchiche,ESP,DF,Athletic Club,36,12,12,989,11.0,1,0,1,1,0,0,3,1,0.09,0.0,0.09
+Álex Berenguer,ESP,MF,Athletic Club,31,14,10,979,10.9,5,4,9,3,2,2,1,0,0.46,0.37,0.83
+Facundo Bernal,URU,MF,Real Betis,23,8,6,466,5.2,0,0,0,0,0,0,2,1,0.0,0.0,0.0
+Marc Bernal,ESP,MF,Barcelona,19,11,5,520,5.8,0,2,2,0,0,0,2,0,0.0,0.35,0.35
+Juan Berrocal,ESP,DF,Málaga,27,4,1,117,1.3,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Pedro Bigas,ESP,DF,Elche,36,6,2,214,2.4,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Antonio Blanco,ESP,MF,Alavés,26,14,13,1104,12.3,0,1,1,0,0,0,3,0,0.0,0.08,0.08
+Aimar Blazquez,ESP,FW,Valencia,20,3,0,46,0.5,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Adama Boiro,ESP,DF,Athletic Club,24,1,0,21,0.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Sebastián Boselli,URU,DF,Getafe,23,11,5,518,5.8,0,0,0,0,0,0,4,1,0.0,0.0,0.0
+Lucas Boyé,ARG,FW,Alavés,30,13,13,989,11.0,7,1,8,5,2,3,2,0,0.64,0.09,0.73
+Enzo Boyomo,CMR,DF,Osasuna,25,10,9,831,9.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Abel Bretones,ESP,DF,Osasuna,26,12,10,980,10.9,0,0,0,0,0,0,3,0,0.0,0.0,0.0
+Brugui,ESP,MFFW,Levante,30,14,13,1115,12.4,5,1,6,5,0,0,0,0,0.4,0.08,0.48
+Tajon Buchanan,CAN,MFFW,Villarreal,27,13,10,882,9.8,2,0,2,2,0,0,3,0,0.2,0.0,0.2
+Ante Budimir,CRO,FW,Osasuna,35,15,13,1171,13.0,10,0,10,5,5,5,2,0,0.77,0.0,0.77
+Manu Bueno,ESP,MF,Sevilla,22,5,0,147,1.6,1,0,1,1,0,0,1,1,0.61,0.0,0.61
+Facundo Buonanotte,ARG,MF,Elche,21,8,3,355,3.9,1,1,2,0,1,1,2,0,0.25,0.25,0.51
+Leandro Cabrera,URU,DF,Espanyol,35,11,11,990,11.0,1,0,1,1,0,0,2,0,0.09,0.0,0.09
+Sebastián Cáceres,URU,DF,Celta Vigo,27,7,7,586,6.5,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Jens Cajuste,SWE,MF,Málaga,27,5,2,160,1.8,1,0,1,1,0,0,0,0,0.56,0.0,0.56
+Álex Calatrava,ESP,MF,Espanyol,26,11,7,568,6.3,1,0,1,1,0,0,3,0,0.16,0.0,0.16
+Fernando Calero,ESP,DF,Málaga,31,4,4,331,3.7,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Eduardo Camavinga,FRA,MF,Real Madrid,24,14,5,559,6.2,1,1,2,1,0,0,3,0,0.16,0.16,0.32
+Sergio Camello,ESP,FW,Rayo Vallecano,25,13,12,902,10.0,7,2,9,7,0,0,5,0,0.7,0.2,0.9
+Peio Canales,ESP,MF,Athletic Club,21,12,8,796,8.8,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Sergio Canales,ESP,MF,Racing Sant,35,15,14,1114,12.4,3,1,4,2,1,1,1,0,0.24,0.08,0.32
+João Cancelo,POR,DF,Barcelona,32,13,8,660,7.3,1,2,3,1,0,0,3,0,0.14,0.27,0.41
+Dani Cárdenas,ESP,GK,Rayo Vallecano,29,3,2,211,2.3,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Sergi Cardona,ESP,DF,Villarreal,27,10,6,559,6.2,0,1,1,0,0,0,1,0,0.0,0.16,0.16
+Johnny Cardoso,USA,MF,Atlético Madrid,25,11,5,495,5.5,1,1,2,1,0,0,3,0,0.18,0.18,0.36
+Carmona,ESP,DFMF,Sevilla,24,5,0,90,1.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Sergio Carreira,ESP,MF,Celta Vigo,26,14,8,891,9.9,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Álvaro Carreras,ESP,DF,Real Madrid,23,7,5,311,3.5,1,0,1,1,0,0,1,0,0.29,0.0,0.29
+Dani Carvajal,ESP,DF,Getafe,34,4,4,349,3.9,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Marc Casado,ESP,MF,Dep. A Coruña,23,7,5,372,4.1,0,1,1,0,0,0,0,0,0.0,0.24,0.24
+Castrin,ESP,DF,Sevilla,23,14,12,1128,12.5,0,0,0,0,0,0,3,0,0.0,0.0,0.0
+Jonny Castro,ESP,DF,Alavés,32,13,12,1025,11.4,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Catena,ESP,DF,Osasuna,32,13,13,1169,13.0,1,1,2,1,0,0,5,1,0.08,0.08,0.15
+Dani Ceballos,ESP,MF,Real Betis,30,9,2,296,3.3,0,2,2,0,0,0,1,0,0.0,0.61,0.61
+Lucas Cepeda,CHI,FWMF,Elche,24,15,8,736,8.2,0,2,2,0,0,0,2,0,0.0,0.24,0.24
+Andreas Christensen,DEN,DF,Barcelona,30,9,4,470,5.2,0,1,1,0,0,0,0,0,0.0,0.19,0.19
+Chupete,ESP,FW,Málaga,22,15,10,1029,11.4,1,0,1,0,1,2,4,0,0.09,0.0,0.09
+Víctor Chust,ESP,DF,Elche,26,15,15,1350,15.0,0,1,1,0,0,0,2,0,0.0,0.07,0.07
+Pathé Ciss,SEN,MFDF,Rayo Vallecano,32,13,13,1170,13.0,0,0,0,0,0,1,6,0,0.0,0.0,0.0
+Santi Comesaña,ESP,MF,Villarreal,30,14,10,771,8.6,0,1,1,0,0,0,4,0,0.0,0.12,0.12
+Copete,ESP,DF,Valencia,27,3,3,252,2.8,1,0,1,1,0,0,0,0,0.36,0.0,0.36
+Iker Córdoba,ESP,DF,Valencia,21,3,0,105,1.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Félix Correia,POR,MF,Sevilla,25,11,11,804,8.9,3,3,6,3,0,0,2,0,0.34,0.34,0.67
+Paco Cortés,ESP,MF,Levante,19,7,1,102,1.1,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Logan Costa,CPV,DF,Villarreal,25,5,5,442,4.9,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Thibaut Courtois,BEL,GK,Real Madrid,34,15,15,1350,15.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Juan Cruz,ESP,MFFW,Málaga,26,10,3,288,3.2,0,1,1,0,0,0,1,0,0.0,0.31,0.31
+Pau Cubarsí,ESP,DF,Barcelona,19,12,12,1051,11.7,0,2,2,0,0,0,2,0,0.0,0.17,0.17
+Cucho,COL,FW,Real Betis,27,11,9,716,8.0,3,2,5,3,0,0,2,0,0.38,0.25,0.63
+Marc Cucurella,ESP,DF,Real Madrid,28,16,11,1131,12.6,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Arnaut Danjuma,NED,FWMF,Valencia,29,14,11,1042,11.6,2,1,3,2,0,0,0,0,0.17,0.09,0.26
+Jonathan David,CAN,FW,Atlético Madrid,26,10,5,494,5.5,5,3,8,5,0,0,0,0,0.91,0.55,1.46
+Davinchi,ESP,MFDF,Getafe,19,9,2,198,2.2,0,0,0,0,0,0,3,0,0.0,0.0,0.0
+Romain Del Castillo,FRA,FWMF,Osasuna,30,3,0,55,0.6,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Nelson Deossa,COL,MFFW,Real Betis,26,15,5,574,6.4,1,2,3,1,0,0,2,0,0.16,0.31,0.47
+Mouctar Diakhaby,GUI,DF,Valencia,29,7,4,352,3.9,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Selu Diallo,ESP,MF,Alavés,23,1,0,27,0.3,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Grady Diangana,COD,FWMF,Elche,28,5,0,120,1.3,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Brahim Díaz,MAR,MF,Real Madrid,27,7,2,198,2.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Dani Díaz,ESP,MF,Real Sociedad,20,2,0,19,0.2,1,0,1,1,0,0,0,0,4.74,0.0,4.74
+Diego Diaz,ESP,FW,Racing Sant,21,1,0,14,0.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Julio Diaz,ESP,MF,Sevilla,21,6,1,108,1.2,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Pedro Díaz,ESP,MF,Rayo Vallecano,28,13,7,703,7.8,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Aliou Dieng,MLI,MF,Valencia,29,7,2,244,2.7,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Stole Dimitrievski,MKD,GK,Valencia,32,15,15,1350,15.0,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Yan Diomandé,CIV,MF,Real Madrid,20,16,10,996,11.1,3,3,6,3,0,0,2,0,0.27,0.27,0.54
+Matías Dituro,ARG,GK,Elche,39,15,15,1350,15.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Álvaro djaló,GNB,MF,Athletic Club,27,1,0,10,0.1,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Djené,TOG,DF,Getafe,34,12,12,980,10.9,0,0,0,0,0,0,4,2,0.0,0.0,0.0
+Marko Dmitrović,SRB,GK,Espanyol,34,7,7,630,7.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Tyrhys Dolan,ENG,MF,Espanyol,24,12,8,736,8.2,1,1,2,1,0,0,0,0,0.12,0.12,0.24
+Jorge Domínguez,ESP,DF,Atlético Madrid,16,1,1,45,0.5,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Carlos Dotor,ESP,MFFW,Málaga,25,12,11,891,9.9,2,0,2,2,0,0,3,0,0.2,0.0,0.2
+Couhaib Driouech,MAR,FW,Celta Vigo,24,9,3,315,3.5,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Vanja Drkušič,SVN,DF,Espanyol,27,8,5,453,5.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Jonathan Dubasin,BEL,MFFW,Osasuna,26,13,6,557,6.2,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Denzel Dumfries,NED,DF,Real Madrid,30,10,5,478,5.3,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Pablo Durán,ESP,FW,Celta Vigo,25,12,7,682,7.6,3,0,3,3,0,0,0,0,0.4,0.0,0.4
+Hugo Duro,ESP,FW,Valencia,27,13,5,454,5.0,1,1,2,1,0,0,0,0,0.2,0.2,0.4
+Mauro Echegoyen,ESP,MF,Osasuna,21,1,0,28,0.3,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Zakaria Eddahchouri,NED,FW,Dep. A Coruña,26,5,0,83,0.9,1,0,1,1,0,0,0,0,1.08,0.0,1.08
+Bright Ede,POL,DF,Dep. A Coruña,19,6,5,461,5.1,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Chidera Ejuke,NGA,MFFW,Sevilla,28,13,3,519,5.8,1,2,3,1,0,0,1,0,0.17,0.35,0.52
+Harvey Elliott,ENG,FWMF,Valencia,23,6,0,157,1.7,0,0,0,0,0,0,2,1,0.0,0.0,0.0
+Endrick,BRA,MF,Real Madrid,20,5,1,106,1.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Ramón Enríquez,ESP,MF,Málaga,25,14,3,471,5.2,0,1,1,0,0,0,3,0,0.0,0.19,0.19
+Xavi Espart,ESP,DF,Barcelona,19,8,8,648,7.2,1,2,3,1,0,0,1,0,0.14,0.28,0.42
+Carlos Espí,ESP,FW,Real Madrid,21,11,0,92,1.0,3,0,3,3,0,0,1,0,2.93,0.0,2.93
+Karl Etta Eyong,CMR,FW,Levante,23,10,2,284,3.2,2,1,3,2,0,0,1,0,0.63,0.32,0.95
+Edu Expósito,ESP,MF,Espanyol,30,14,12,1071,11.9,1,0,1,1,0,0,4,0,0.08,0.0,0.08
+Abde Ezzalzouli,MAR,MF,Real Betis,24,12,11,929,10.3,5,0,5,5,0,0,1,0,0.48,0.0,0.48
+Brian Fariñas,ESP,DF,Barcelona,20,3,2,146,1.6,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Abdoulaye Faye,SEN,DF,Celta Vigo,22,1,1,45,0.5,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Aleix Febas,ESP,MF,Celta Vigo,30,7,5,487,5.4,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Pedro Felipe,BRA,DF,Racing Sant,22,9,6,475,5.3,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Kiko Femenía,ESP,DFMF,Getafe,35,9,6,376,4.2,0,0,0,0,0,0,2,1,0.0,0.0,0.0
+Aitor Fernández,ESP,GK,Osasuna,35,6,6,540,6.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Juan Fernández,ESP,FW,Málaga,19,1,0,12,0.1,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Marcos Fernández,ESP,MF,Espanyol,23,12,1,279,3.1,1,1,2,1,0,0,2,0,0.32,0.32,0.65
+Pelayo Fernandez,ESP,DF,Rayo Vallecano,23,2,1,67,0.7,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Roberto Férnandez,ESP,FW,Espanyol,24,15,15,1305,14.5,8,0,8,8,0,0,1,0,0.55,0.0,0.55
+Thiago Fernández,ARG,MFFW,Levante,22,13,12,950,10.6,0,1,1,0,0,0,1,0,0.0,0.09,0.09
+Álvaro Fidalgo,MEX,MF,Real Betis,29,4,0,69,0.8,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Junior Firpo,DOM,DF,Real Betis,30,3,3,193,2.1,0,0,0,0,0,0,3,0,0.0,0.0,0.0
+Youssouf Fofana,FRA,MF,Sevilla,27,12,11,975,10.8,3,3,6,3,0,0,1,0,0.28,0.28,0.55
+Pablo Fornals,ESP,MF,Real Betis,30,14,12,1020,11.3,1,3,4,1,0,0,1,0,0.09,0.26,0.35
+Héctor Fort,ESP,DF,Real Sociedad,20,10,4,350,3.9,0,1,1,0,0,0,1,0,0.0,0.26,0.26
+Fortuño,ESP,GK,Espanyol,25,8,8,720,8.0,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Dimitri Foulquier,FRA,DFMF,Valencia,33,1,0,7,0.1,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Juan Foyth,ARG,DFMF,Villarreal,28,6,6,479,5.3,0,0,0,0,0,0,3,0,0.0,0.0,0.0
+Alex Freeman,USA,DF,Villarreal,22,14,9,895,9.9,1,0,1,1,0,0,2,0,0.1,0.0,0.1
+Jorge de Frutos,ESP,MFFW,Rayo Vallecano,29,12,12,911,10.1,4,2,6,4,0,0,1,1,0.4,0.2,0.59
+Javi Galán,ESP,MF,Celta Vigo,32,13,8,706,7.8,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Iñigo Ruiz de Galarreta,ESP,MF,Athletic Club,33,11,8,545,6.1,0,1,1,0,0,0,5,0,0.0,0.17,0.17
+Einar Galilea,ESP,DF,Málaga,32,9,9,717,8.0,0,0,0,0,0,0,3,0,0.0,0.0,0.0
+Álvaro García,ESP,MFFW,Rayo Vallecano,34,13,11,887,9.9,4,2,6,4,0,0,2,0,0.41,0.2,0.61
+Andrés García,ESP,MFDF,Getafe,23,14,11,1057,11.7,0,1,1,0,0,0,1,0,0.0,0.09,0.09
+Eric García,ESP,DF,Barcelona,25,13,11,935,10.4,1,0,1,1,0,0,0,0,0.1,0.0,0.1
+Fran Garcia,ESP,DF,Real Betis,27,13,11,1067,11.9,0,1,1,0,0,0,1,0,0.0,0.08,0.08
+Hugo García,ESP,MF,Celta Vigo,20,9,2,261,2.9,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Joan García,ESP,GK,Barcelona,25,15,15,1305,14.5,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Pablo Garcia,ESP,FW,Real Betis,20,3,0,54,0.6,1,0,1,1,0,0,1,0,1.67,0.0,1.67
+Pablo Garcia,ESP,MF,Racing Sant,20,10,3,398,4.4,3,0,3,3,0,0,0,0,0.68,0.0,0.68
+Rubén García,ESP,MFFW,Osasuna,33,15,11,872,9.7,1,1,2,1,0,0,1,0,0.1,0.1,0.21
+Víctor García,ESP,MFFW,Levante,29,13,5,537,6.0,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Gavi,ESP,MF,Barcelona,22,9,3,264,2.9,1,0,1,1,0,0,0,0,0.34,0.0,0.34
+Beñat Gerenabarrena,ESP,MF,Athletic Club,23,12,9,783,8.7,0,0,0,0,0,0,5,0,0.0,0.0,0.0
+Teun Gijselhart,NED,MF,Dep. A Coruña,21,1,0,27,0.3,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Gnangoro,ESP,MF,Rayo Vallecano,22,11,4,424,4.7,0,1,1,0,0,0,3,0,0.0,0.21,0.21
+Moi Gómez,ESP,MF,Osasuna,32,11,10,795,8.8,0,2,2,0,0,0,2,0,0.0,0.23,0.23
+Sergio Gómez,ESP,DF,Real Sociedad,26,16,13,1183,13.1,0,1,1,0,0,0,1,0,0.0,0.08,0.08
+Valentín Gómez,ARG,DF,Real Betis,23,5,4,439,4.9,1,0,1,1,0,0,1,0,0.21,0.0,0.21
+Facundo González,URU,DF,Racing Sant,23,6,3,247,2.7,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Hugo González,ESP,FW,Celta Vigo,23,7,6,347,3.9,1,2,3,0,1,1,0,0,0.26,0.52,0.78
+Urko González,ESP,MF,Espanyol,25,9,6,480,5.3,0,0,0,0,0,0,3,0,0.0,0.0,0.0
+Anthony Gordon,ENG,FWMF,Barcelona,25,15,11,940,10.4,3,5,8,3,0,0,1,0,0.29,0.48,0.77
+Jon Gorrotxategi,ESP,MF,Real Sociedad,24,12,7,663,7.4,0,1,1,0,0,0,0,0,0.0,0.14,0.14
+Álex Grimaldo,ESP,DF,Atlético Madrid,31,15,13,1213,13.5,7,2,9,2,5,5,1,0,0.52,0.15,0.67
+Nemanja Gudelj,SRB,DFMF,Getafe,35,12,11,1005,11.2,0,0,0,0,0,0,5,0,0.0,0.0,0.0
+Gonçalo Guedes,POR,MF,Real Sociedad,30,15,9,855,9.5,3,1,4,3,0,0,0,0,0.32,0.11,0.42
+Javi Guerra,ESP,MFFW,Valencia,23,15,15,1235,13.7,0,5,5,0,0,0,3,0,0.0,0.36,0.36
+Ander Guevara,ESP,MF,Alavés,29,10,3,347,3.9,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Maguette Gueye,SEN,MF,Racing Sant,23,7,1,159,1.8,1,0,1,1,0,0,0,0,0.57,0.0,0.57
+Pape Gueye,SEN,MF,Villarreal,27,14,12,1077,12.0,3,1,4,2,1,1,3,1,0.25,0.08,0.33
+Nico Guillén,ESP,MF,Sevilla,18,2,1,90,1.0,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Péter Gulácsi,HUN,GK,Villarreal,36,11,11,990,11.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Arda Güler,TUR,MF,Real Madrid,21,16,14,1035,11.5,4,6,10,4,0,0,1,0,0.35,0.52,0.87
+Giorgi Guliashvili,GEO,FW,Racing Sant,25,7,0,95,1.1,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Jon Guridi,ESP,MF,Sevilla,31,10,7,472,5.2,1,0,1,0,1,1,3,0,0.19,0.0,0.19
+Gorka Guruzeta,ESP,FW,Athletic Club,30,5,2,183,2.0,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Justin de Haas,NED,DF,Valencia,26,7,7,500,5.6,0,1,1,0,0,0,2,0,0.0,0.18,0.18
+Dávid Hancko,SVK,DF,Atlético Madrid,28,16,14,1295,14.4,0,2,2,0,0,0,1,0,0.0,0.14,0.14
+Quilindschy Hartman,NED,DFMF,Espanyol,25,9,6,592,6.6,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Javi Hernández,ESP,MF,Espanyol,22,15,12,1019,11.3,0,7,7,0,0,0,3,0,0.0,0.62,0.62
+Yeremay Hernández,ESP,MFFW,Dep. A Coruña,23,14,8,689,7.7,1,1,2,0,1,1,3,0,0.13,0.13,0.26
+Manu Hernando,ESP,DF,Racing Sant,28,5,4,396,4.4,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Jorge Herrando,ESP,DF,Osasuna,25,4,4,275,3.1,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Sergio Herrera,ESP,GK,Osasuna,33,9,9,810,9.0,0,0,0,0,0,0,3,0,0.0,0.0,0.0
+Yangel Herrera,VEN,MF,Real Sociedad,28,9,6,510,5.7,1,0,1,1,0,0,4,0,0.18,0.0,0.18
+Alfonso Herrero,ESP,GK,Málaga,32,15,15,1350,15.0,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Omar El Hilali,MAR,DF,Espanyol,23,14,14,1242,13.8,0,1,1,0,0,0,2,2,0.0,0.07,0.07
+Roger Hinojo,ESP,DF,Espanyol,21,12,11,840,9.3,0,0,0,0,0,0,5,0,0.0,0.0,0.0
+Morten Hjulmand,DEN,MF,Atlético Madrid,27,12,8,676,7.5,0,0,0,0,0,0,3,0,0.0,0.0,0.0
+Ali Houary,MAR,MF,Elche,21,5,4,248,2.8,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Dean Huijsen,ESP,DF,Real Madrid,21,14,14,1212,13.5,1,0,1,1,0,0,2,1,0.07,0.0,0.07
+Pablo Ibáñez,ESP,MF,Alavés,28,15,14,1179,13.1,1,0,1,1,0,0,3,0,0.08,0.0,0.08
+Iglesias,ESP,DF,Sevilla,28,15,15,1324,14.7,1,2,3,1,0,0,4,0,0.07,0.14,0.2
+Borja Iglesias,ESP,FW,Celta Vigo,33,4,0,90,1.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Isco,ESP,MF,Real Betis,34,14,11,846,9.4,3,2,5,2,1,1,1,0,0.32,0.21,0.53
+Eneko Jauregi,ESP,FW,Málaga,30,3,1,61,0.7,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Mikel Jauregizar,ESP,MF,Athletic Club,23,7,3,303,3.4,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Gabriel Jesus,BRA,FW,Barcelona,29,9,3,290,3.2,3,1,4,3,0,0,0,0,0.93,0.31,1.24
+Jofre,ESP,MF,Espanyol,25,5,0,59,0.7,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Frenkie de Jong,NED,DFMF,Barcelona,29,5,3,297,3.3,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Josan,ESP,DFMF,Elche,37,5,0,51,0.6,0,1,1,0,0,0,1,0,0.0,1.76,1.76
+Luiz Lúcio Reis Júnior,BRA,GK,Villarreal,25,4,4,360,4.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Vinicius Júnior,BRA,MFFW,Real Madrid,26,12,10,865,9.6,2,3,5,2,0,0,2,1,0.21,0.31,0.52
+Ferran Jutglà,ESP,FW,Celta Vigo,27,13,9,750,8.3,3,0,3,3,0,0,0,0,0.36,0.0,0.36
+Lee Kang-in,KOR,FWMF,Atlético Madrid,25,16,13,972,10.8,3,2,5,3,0,0,2,0,0.28,0.19,0.46
+Giorgi Kochorashvili,GEO,MF,Sevilla,27,10,4,429,4.8,0,1,1,0,0,0,2,0,0.0,0.21,0.21
+Koke,ESP,MF,Atlético Madrid,34,13,7,752,8.4,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Umaru Konare,ESP,FW,Elche,22,1,0,22,0.2,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Ibrahima Konaté,FRA,DF,Real Madrid,27,13,13,1170,13.0,0,0,0,0,0,0,5,0,0.0,0.0,0.0
+Ville Koski,FIN,DF,Alavés,24,15,14,1269,14.1,1,0,1,1,0,0,0,0,0.07,0.0,0.07
+Jules Koundé,FRA,DF,Barcelona,28,10,5,562,6.2,1,1,2,1,0,0,0,0,0.16,0.16,0.32
+Takefusa Kubo,JPN,MF,Real Sociedad,25,10,6,464,5.2,1,1,2,1,0,0,0,0,0.19,0.19,0.39
+Adrián de la Fuente,ESP,DF,Levante,27,13,11,1035,11.5,2,1,3,2,0,0,4,0,0.17,0.09,0.26
+Yoel Lago,ESP,DF,Celta Vigo,22,12,11,1035,11.5,0,0,0,0,0,0,5,0,0.0,0.0,0.0
+Aymeric Laporte,ESP,DF,Athletic Club,32,13,12,1088,12.1,1,0,1,1,0,0,1,1,0.08,0.0,0.08
+David Larrubia,ESP,MF,Málaga,24,15,13,1210,13.4,0,1,1,0,0,0,4,0,0.0,0.07,0.07
+Robin Le Normand,ESP,DF,Atlético Madrid,30,10,6,564,6.3,1,0,1,1,0,0,2,1,0.16,0.0,0.16
+Alex Lebarbier,FRA,MF,Real Sociedad,22,1,0,11,0.1,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Florian Lejeune,FRA,DF,Rayo Vallecano,35,14,14,1260,14.0,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Youssef Lekhedim,ESP,MFDF,Alavés,21,12,2,426,4.7,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Thomas Lemar,FRA,MF,Elche,31,10,5,487,5.4,1,0,1,1,0,0,1,0,0.18,0.0,0.18
+Dominik Livaković,CRO,GK,Barcelona,31,1,1,90,1.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Diego Llorente,ESP,DF,Real Betis,33,5,5,375,4.2,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Marcos Llorente,ESP,DFMF,Atlético Madrid,31,16,13,1220,13.6,0,1,1,0,0,0,3,0,0.0,0.07,0.07
+Giovani Lo Celso,ARG,MF,Real Betis,30,3,1,93,1.0,0,1,1,0,0,0,0,0,0.0,0.97,0.97
+Julen Lobete,ESP,FWMF,Málaga,26,1,0,6,0.1,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Ademola Lookman,NGA,FWMF,Atlético Madrid,29,11,9,606,6.7,1,0,1,1,0,0,2,0,0.15,0.0,0.15
+Fermin López,ESP,MF,Barcelona,23,13,11,930,10.3,8,6,14,8,0,0,4,1,0.77,0.58,1.35
+José López,ESP,DF,Espanyol,20,2,1,120,1.3,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Oscar Lopez,BOL,MF,Getafe,20,2,0,11,0.1,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Unai López,ESP,MF,Rayo Vallecano,31,14,14,1135,12.6,1,3,4,1,0,0,4,0,0.08,0.24,0.32
+Dani Lorenzo,ESP,MF,Málaga,23,14,10,881,9.8,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Johaneko Louis-Jean,FRA,DFMF,Athletic Club,22,10,4,288,3.2,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Miguel Loureiro,ESP,DF,Dep. A Coruña,30,11,8,742,8.2,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Pol Lozano,ESP,MF,Espanyol,27,11,6,664,7.4,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+José Luis Gayà,ESP,DF,Valencia,31,12,11,970,10.8,0,0,0,0,0,0,1,1,0.0,0.0,0.0
+Luismi,ESP,MF,Dep. A Coruña,25,15,10,760,8.4,1,2,3,1,0,0,2,0,0.12,0.24,0.36
+Andriy Lunin,UKR,GK,Real Madrid,27,1,1,90,1.0,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Iker Luque,ESP,MF,Racing Sant,21,9,6,566,6.3,1,2,3,1,0,0,3,0,0.16,0.32,0.48
+Carlos Macià,ESP,MF,Villarreal,18,11,6,553,6.1,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Pablo Maffeo,ESP,DFMF,Valencia,29,13,11,875,9.7,0,0,0,0,0,0,4,0,0.0,0.0,0.0
+Aitor Mañas,ESP,FW,Alavés,23,10,1,176,2.0,1,0,1,1,0,0,0,0,0.51,0.0,0.51
+Aïssa Mandi,ALG,DF,Levante,35,13,13,1142,12.7,0,0,0,0,0,0,4,0,0.0,0.0,0.0
+Orel Mangala,BEL,MF,Getafe,28,12,10,949,10.5,1,0,1,1,0,0,2,0,0.09,0.0,0.09
+Mantilla,ESP,DF,Racing Sant,26,10,10,809,9.0,0,1,1,0,0,0,3,0,0.0,0.11,0.11
+Alex Marchal,ESP,MF,Real Sociedad,19,5,0,116,1.3,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+José María Giménez,URU,DF,Dep. A Coruña,31,12,11,1002,11.1,0,0,0,0,0,0,3,0,0.0,0.0,0.0
+José María Giménez,URU,DF,Atlético Madrid,31,2,0,37,0.4,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Mariano,DOM,FW,Alavés,33,15,5,641,7.1,4,5,9,4,0,0,3,0,0.56,0.7,1.26
+Pablo Marín,ESP,MFDF,Real Sociedad,23,3,3,184,2.0,0,0,0,0,0,0,0,1,0.0,0.0,0.0
+Unai Marrero,ESP,GK,Real Sociedad,25,1,1,90,1.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Aarón Martín,ESP,DF,Racing Sant,29,8,2,260,2.9,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Andrés Martín,ESP,MF,Racing Sant,27,6,4,379,4.2,1,0,1,0,1,2,0,0,0.24,0.0,0.24
+Carlos Martín,ESP,MF,Atlético Madrid,24,1,1,56,0.6,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Gerard Martín,ESP,DF,Barcelona,24,15,12,1050,11.7,1,0,1,1,0,0,2,0,0.09,0.0,0.09
+Iván Martín,ESP,MF,Racing Sant,27,13,12,1055,11.7,1,0,1,1,0,0,2,0,0.09,0.0,0.09
+Jon Martin,ESP,DF,Real Sociedad,20,14,13,1147,12.7,1,1,2,1,0,0,3,1,0.08,0.08,0.16
+Mario Martín,ESP,MF,Getafe,22,11,10,779,8.7,0,0,0,0,0,0,6,2,0.0,0.0,0.0
+Arnau Martinez,ESP,DF,Valencia,23,11,7,655,7.3,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Dani Martínez,ESP,DF,Atlético Madrid,22,4,3,221,2.5,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Joaquín Martínez Gauna,ESP,MF,Sevilla,23,2,2,154,1.7,1,1,2,1,0,0,0,0,0.58,0.58,1.17
+Pablo Martínez,ESP,MF,Málaga,28,11,7,697,7.7,1,2,3,1,0,0,1,0,0.13,0.26,0.39
+Sergio Martínez,ESP,MF,Racing Sant,19,2,2,113,1.3,1,0,1,1,0,0,0,0,0.8,0.0,0.8
+Toni Martínez,ESP,FW,Alavés,29,14,10,871,9.7,2,0,2,1,1,1,2,0,0.21,0.0,0.21
+Aaron Mayol,ESP,MF,Valencia,18,6,4,370,4.1,1,0,1,1,0,0,1,0,0.24,0.0,0.24
+Borja Mayoral,ESP,FW,Getafe,29,5,0,54,0.6,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Kylian Mbappé,FRA,FW,Real Madrid,27,16,15,1354,15.0,14,3,17,11,3,5,3,0,0.93,0.2,1.13
+David Mella,ESP,MFDF,Dep. A Coruña,21,9,7,539,6.0,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Rodrigo Mendoza,ESP,MF,Atlético Madrid,21,9,2,240,2.7,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Izan Merino,ESP,MF,Málaga,20,10,8,614,6.8,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Georges Mikautadze,GEO,FW,Villarreal,26,15,9,909,10.1,6,1,7,4,2,2,1,0,0.59,0.1,0.69
+Éder Militão,BRA,DFMF,Real Madrid,28,2,0,15,0.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Pere Milla,ESP,FW,Espanyol,34,9,3,285,3.2,0,1,1,0,0,0,1,0,0.0,0.32,0.32
+Christian Mitogo,ESP,FW,Athletic Club,17,1,0,23,0.3,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Johan Mojica,COL,DFMF,Getafe,34,13,12,1071,11.9,0,0,0,0,0,0,5,0,0.0,0.0,0.0
+Alberto Moleiro,ESP,MFFW,Villarreal,23,15,11,877,9.7,2,6,8,2,0,0,1,0,0.21,0.62,0.82
+Jon Moncayola,ESP,MF,Osasuna,28,15,14,1144,12.7,0,0,0,0,0,0,4,0,0.0,0.0,0.0
+Javi Morcillo,ESP,MFDF,Elche,20,13,11,984,10.9,0,0,0,0,0,0,3,0,0.0,0.0,0.0
+Gerard Moreno,ESP,FW,Villarreal,34,12,5,462,5.1,2,0,2,1,1,1,0,0,0.39,0.0,0.39
+Tete Morente,ESP,MFFW,Elche,30,13,5,555,6.2,0,3,3,0,0,0,2,0,0.0,0.49,0.49
+Ilaix Moriba,GUI,MF,Celta Vigo,23,15,14,1167,13.0,1,0,1,1,0,0,2,0,0.08,0.0,0.08
+Raúl Moro,ESP,MFFW,Osasuna,24,12,5,547,6.1,0,2,2,0,0,0,0,0,0.0,0.33,0.33
+Gabriel Moscardo,BRA,MF,Espanyol,21,9,3,265,2.9,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Santiago Mouriño,URU,DF,Villarreal,24,12,8,714,7.9,0,0,0,0,0,0,3,0,0.0,0.0,0.0
+Aihen Muñoz,ESP,DF,Real Sociedad,29,6,3,257,2.9,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Iker Muñoz,ESP,MF,Osasuna,24,13,7,725,8.1,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Joaquín Muñoz,ESP,MF,Málaga,27,13,9,668,7.4,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Diego Murillo,ESP,DF,Málaga,25,3,3,270,3.0,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Yanis Musuayi,BEL,FW,Levante,19,5,1,128,1.4,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Natan,BRA,DF,Real Betis,25,13,13,1170,13.0,1,0,1,1,0,0,2,0,0.08,0.0,0.08
+Pau Navarro,ESP,DF,Villarreal,21,7,6,520,5.8,0,0,0,0,0,0,3,1,0.0,0.0,0.0
+Roberto Navarro,ESP,MF,Athletic Club,24,12,7,703,7.8,2,0,2,2,0,0,2,0,0.26,0.0,0.26
+Ximo Navarro,ESP,DF,Dep. A Coruña,36,11,9,697,7.7,0,0,0,0,0,0,3,0,0.0,0.0,0.0
+Ifeanyi Ndukwe,AUT,DF,Levante,18,8,6,543,6.0,1,0,1,1,0,0,0,0,0.17,0.0,0.17
+Martim Neto,POR,MF,Elche,23,11,5,474,5.3,1,0,1,1,0,0,1,0,0.19,0.0,0.19
+Adrian Niño,ESP,FW,Málaga,22,11,7,730,8.1,7,1,8,7,0,0,1,0,0.86,0.12,0.99
+Fernando Niño,ESP,FW,Elche,26,15,13,1045,11.6,6,0,6,5,1,1,2,0,0.52,0.0,0.52
+Nizar,ESP,FW,Villarreal,22,2,0,12,0.1,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Lucas Noubi,BEL,DF,Dep. A Coruña,21,6,6,540,6.0,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Hugo Novoa,ESP,DFMF,Alavés,23,4,0,103,1.1,1,0,1,1,0,0,0,0,0.87,0.0,0.87
+Bil Nsongo,CMR,FW,Dep. A Coruña,22,15,13,1025,11.4,2,0,2,2,0,0,1,0,0.18,0.0,0.18
+Randy Nteka,ANG,FW,Rayo Vallecano,29,7,2,273,3.0,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Álvaro Núñez,ESP,DFMF,Celta Vigo,26,6,6,488,5.4,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Unai Núñez,ESP,DF,Espanyol,29,8,5,455,5.1,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Jan Oblak,SVN,GK,Atlético Madrid,33,16,16,1440,16.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Job Ochieng',KEN,MF,Real Sociedad,23,10,4,407,4.5,1,3,4,1,0,0,0,0,0.22,0.66,0.88
+Xanet Olaiz,ESP,DF,Alavés,21,2,0,22,0.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Olasagasti,ESP,MF,Levante,26,15,14,1244,13.8,1,2,3,1,0,0,1,0,0.07,0.14,0.22
+Dani Olmo,ESP,MF,Barcelona,28,13,5,529,5.9,2,4,6,2,0,0,1,0,0.34,0.68,1.02
+Tani Oluwaseyi,CAN,MFFW,Villarreal,26,10,5,469,5.2,1,0,1,1,0,0,0,0,0.19,0.0,0.19
+Aimar Oroz,ESP,MFFW,Osasuna,25,6,5,369,4.1,1,0,1,1,0,0,1,0,0.24,0.0,0.24
+Ángel Ortíz,ESP,DF,Real Betis,22,6,3,248,2.8,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Arnau Ortiz,ESP,MF,Atlético Madrid,25,7,1,174,1.9,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Asier Osambela,ESP,DFMF,Osasuna,22,13,3,453,5.0,1,0,1,1,0,0,2,0,0.2,0.0,0.2
+Orri Óskarsson,ISL,FW,Real Sociedad,22,13,8,732,8.1,4,0,4,4,0,0,2,1,0.49,0.0,0.49
+Abiel Osorio,ARG,FW,Elche,24,11,3,400,4.4,1,0,1,1,0,0,1,0,0.23,0.0,0.23
+David Otorbi,ESP,MF,Valencia,19,10,3,371,4.1,1,1,2,1,0,0,0,0,0.24,0.24,0.49
+Mikel Oyarzabal,ESP,FW,Real Sociedad,29,15,12,1084,12.0,3,5,8,3,0,0,2,0,0.25,0.42,0.66
+Jon Pacheco,ESP,DF,Real Sociedad,25,1,0,21,0.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Álvaro Padilla,ESP,DF,Elche,20,1,0,10,0.1,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Isaac Palazón Camacho,ESP,MFFW,Rayo Vallecano,31,9,6,435,4.8,0,1,1,0,0,0,0,0,0.0,0.21,0.21
+Aitor Paredes,ESP,DF,Athletic Club,26,9,7,668,7.4,2,0,2,2,0,0,1,0,0.27,0.0,0.27
+Troy Parrott,IRL,FW,Real Betis,24,12,4,466,5.2,2,1,3,2,0,0,0,0,0.39,0.19,0.58
+Alex Pastor,ESP,DF,Málaga,27,2,2,135,1.5,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Pedri,ESP,MF,Barcelona,24,16,13,1146,12.7,1,4,5,1,0,0,1,0,0.08,0.31,0.39
+Adrià Pedrosa,ESP,DF,Rayo Vallecano,28,12,10,894,9.9,1,1,2,1,0,0,2,0,0.1,0.1,0.2
+Nicolas Pépé,CIV,MF,Villarreal,31,9,5,524,5.8,2,1,3,2,0,0,1,0,0.34,0.17,0.52
+Peque,ESP,MF,Sevilla,24,7,3,251,2.8,2,1,3,1,1,1,1,0,0.72,0.36,1.08
+Ángel Pérez,ESP,MFDF,Alavés,24,14,13,1003,11.1,2,4,6,2,0,0,3,1,0.18,0.36,0.54
+Ayoze Pérez,ESP,FW,Villarreal,33,15,8,672,7.5,2,3,5,2,0,0,2,0,0.27,0.4,0.67
+Francisco Perez,ESP,MF,Rayo Vallecano,24,7,1,173,1.9,0,0,0,0,0,0,1,1,0.0,0.0,0.0
+Hugo Pérez,ESP,FW,Racing Sant,19,2,0,62,0.7,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Joselu Pérez,ESP,DF,Getafe,22,1,0,7,0.1,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Nacho Pérez,ESP,DF,Levante,18,14,10,872,9.7,1,0,1,1,0,0,0,0,0.1,0.0,0.1
+Jan Peries,ESP,FW,Espanyol,19,1,0,14,0.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Thiago Pinar,ESP,MF,Real Madrid,19,1,0,1,0.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Ezequiel Ponce,ARG,FW,Elche,29,5,1,145,1.6,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Beñat Prados,ESP,MF,Athletic Club,25,6,1,158,1.8,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Matteo Prati,ITA,MF,Racing Sant,22,12,11,889,9.9,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Javi Puado,ESP,FW,Espanyol,28,5,1,105,1.2,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Marc Pubill,ESP,DF,Atlético Madrid,23,12,11,943,10.5,2,0,2,2,0,0,5,0,0.19,0.0,0.19
+Gustavo Puerta,COL,MF,Racing Sant,23,3,3,267,3.0,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Carlos Puga,ESP,DF,Málaga,26,13,9,792,8.8,0,0,0,0,0,0,4,0,0.0,0.0,0.0
+Giacomo Quagliata,ITA,DF,Dep. A Coruña,26,15,14,1197,13.3,1,0,1,1,0,0,4,0,0.08,0.0,0.08
+Dani Raba,ESP,MF,Valencia,31,7,4,323,3.6,1,0,1,1,0,0,3,0,0.28,0.0,0.28
+Ionuț Radu,ROU,GK,Celta Vigo,29,15,15,1350,15.0,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Rafita,ESP,DF,Málaga,22,12,11,944,10.5,0,1,1,0,0,0,2,0,0.0,0.1,0.1
+Pablo Ramon,ESP,DF,Racing Sant,25,13,12,991,11.0,0,1,1,0,0,0,5,0,0.0,0.09,0.09
+Raphinha,BRA,FW,Barcelona,29,15,13,1112,12.4,21,3,24,17,4,4,1,0,1.7,0.24,1.94
+Andrei Ratiu,ROU,DF,Rayo Vallecano,28,11,11,990,11.0,1,2,3,1,0,0,0,0,0.09,0.18,0.27
+Petar Ratkov,SRB,FW,Levante,23,9,3,314,3.5,0,1,1,0,0,0,0,0,0.0,0.29,0.29
+Raúl,ESP,FWMF,Osasuna,26,15,5,516,5.7,1,1,2,1,0,0,2,0,0.17,0.17,0.35
+Abde Rebbach,ALG,MFDF,Alavés,28,15,14,1068,11.9,0,0,0,0,0,0,4,0,0.0,0.0,0.0
+Ángel Recio,ESP,DF,Málaga,23,13,13,1135,12.6,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Federico Redondo,ARG,DF,Elche,23,12,11,911,10.1,1,0,1,0,1,1,4,1,0.1,0.0,0.1
+Alejandro Rego,ESP,MF,Athletic Club,23,5,0,87,1.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Álex Remiro,ESP,GK,Real Sociedad,31,15,15,1350,15.0,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Dani Requena,ESP,MFFW,Levante,22,12,9,813,9.0,2,1,3,2,0,0,4,0,0.22,0.11,0.33
+Roy Revivo,ISR,DF,Elche,23,12,11,956,10.6,1,2,3,1,0,0,2,0,0.09,0.19,0.28
+Oriol Rey,ESP,MF,Levante,28,13,9,818,9.1,0,1,1,0,0,0,1,0,0.0,0.11,0.11
+Diego Rico,ESP,DF,Osasuna,33,5,5,370,4.1,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Clemens Riedel,GER,DF,Espanyol,23,10,8,724,8.0,1,0,1,1,0,0,5,0,0.12,0.0,0.12
+Hugo Rincón,ESP,DF,Athletic Club,23,10,9,780,8.7,1,0,1,1,0,0,2,0,0.12,0.0,0.12
+Luis Rioja,ESP,MFDF,Valencia,33,11,5,522,5.8,1,0,1,1,0,0,2,0,0.17,0.0,0.17
+Rodrigo Riquelme,ESP,MF,Real Betis,26,12,6,490,5.4,3,0,3,3,0,0,0,0,0.55,0.0,0.55
+Alberto Risco,ESP,MF,Getafe,21,4,0,62,0.7,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Marc Roca,ESP,MF,Real Betis,30,12,12,1044,11.6,0,1,1,0,0,0,2,0,0.0,0.09,0.09
+Rodri,ESP,MF,Barcelona,30,13,10,880,9.8,1,1,2,1,0,0,1,0,0.1,0.1,0.2
+Guido Rodríguez,ARG,MF,Valencia,32,11,11,880,9.8,0,0,0,0,0,0,5,0,0.0,0.0,0.0
+Javi Rodríguez,ESP,DF,Celta Vigo,23,10,9,727,8.1,1,1,2,1,0,0,1,0,0.12,0.12,0.25
+Miguel Rodríguez,ESP,MF,Alavés,23,4,0,18,0.2,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Mikel Rodriguez,ESP,MF,Alavés,24,3,2,148,1.6,1,0,1,1,0,0,0,0,0.61,0.0,0.61
+Rafa Rodríguez,ESP,MF,Málaga,23,10,4,357,4.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Riki Rodríguez,ESP,MF,Dep. A Coruña,29,11,6,417,4.6,0,1,1,0,0,0,0,0,0.0,0.22,0.22
+Leo Román,ESP,GK,Dep. A Coruña,26,15,15,1350,15.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Miguel Román,ESP,MF,Celta Vigo,23,7,6,578,6.4,1,2,3,1,0,0,0,0,0.16,0.31,0.47
+Carlos Romero,ESP,DF,Villarreal,25,11,8,789,8.8,2,0,2,2,0,0,2,0,0.23,0.0,0.23
+Cristian Romero,ARG,DF,Atlético Madrid,28,6,5,433,4.8,1,0,1,1,0,0,2,0,0.21,0.0,0.21
+Isaac Romero,ESP,FWMF,Sevilla,26,13,5,482,5.4,5,2,7,5,0,0,5,1,0.93,0.37,1.31
+Iván Romero,ESP,FW,Levante,25,15,13,1037,11.5,4,0,4,4,0,0,2,0,0.35,0.0,0.35
+Zaid Romero,ARG,DF,Getafe,26,10,10,822,9.1,0,0,0,0,0,0,2,1,0.0,0.0,0.0
+Valentin Rosier,FRA,DF,Osasuna,30,8,7,629,7.0,0,1,1,0,0,0,3,0,0.0,0.14,0.14
+Rubén,ESP,DF,Elche,25,7,2,303,3.4,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Antonio Rüdiger,GER,DF,Real Madrid,33,6,5,487,5.4,2,0,2,2,0,0,1,0,0.37,0.0,0.37
+Javi Rueda,ESP,MFFW,Celta Vigo,24,15,10,883,9.8,0,0,0,0,0,0,4,0,0.0,0.0,0.0
+Aitor Ruibal,ESP,FW,Real Betis,30,4,1,127,1.4,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Mathew Ryan,AUS,GK,Levante,34,15,15,1350,15.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Mujaid Sadick,ESP,DF,Rayo Vallecano,26,8,7,583,6.5,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Umar Sadiq,NGA,FW,Valencia,29,8,5,505,5.6,2,0,2,2,0,0,0,0,0.36,0.0,0.36
+Íñigo Sainz-Maza,ESP,MF,Racing Sant,28,4,1,124,1.4,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Kike Salas,ESP,DF,Sevilla,24,13,13,1167,13.0,2,1,3,2,0,0,3,1,0.15,0.08,0.23
+Nathan Saliba,CAN,MF,Villarreal,22,7,3,363,4.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Jorge Salinas,ESP,DF,Racing Sant,19,14,13,1167,13.0,0,2,2,0,0,0,5,0,0.0,0.15,0.15
+José Salinas,ESP,DF,Málaga,26,12,7,619,6.9,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Oihan Sancet,ESP,MF,Athletic Club,26,11,9,756,8.4,2,0,2,2,0,1,2,0,0.24,0.0,0.24
+Kevin Sánchez,ESP,FW,Dep. A Coruña,21,2,0,17,0.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Manu Sánchez,ESP,DF,Levante,26,11,11,935,10.4,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Arouna Sangante,SEN,DF,Sevilla,24,7,5,360,4.0,0,0,0,0,0,0,2,1,0.0,0.0,0.0
+Buba Sangaré,ESP,DF,Elche,19,13,13,1045,11.6,2,0,2,2,0,0,1,0,0.17,0.0,0.17
+Maroan Sannadi,MAR,FW,Athletic Club,25,7,3,257,2.9,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Alejandro Santiago,ESP,MFDF,Espanyol,19,5,5,389,4.3,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Marc Santos,ESP,DF,Levante,16,6,2,266,3.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Unai Santos,ESP,DF,Osasuna,21,3,3,207,2.3,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Mamadou Sarr,SEN,DF,Real Sociedad,21,10,9,806,9.0,0,0,0,0,0,0,3,0,0.0,0.0,0.0
+Ryūnosuke Satō,JPN,MF,Valencia,20,5,4,295,3.3,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Martin Satriano,URU,FWMF,Getafe,25,15,13,1144,12.7,3,2,5,3,0,0,1,0,0.24,0.16,0.39
+Saba Sazonov,GEO,DF,Getafe,24,6,1,160,1.8,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Francho Serrano,ESP,MF,Getafe,25,13,8,679,7.5,0,1,1,0,0,0,2,0,0.0,0.13,0.13
+Nico Serrano,ESP,MF,Athletic Club,23,1,0,5,0.1,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Miguel Sierra,ESP,MFFW,Sevilla,22,8,8,558,6.2,2,0,2,2,0,0,2,0,0.32,0.0,0.32
+Bernardo Silva,POR,MF,Real Madrid,32,13,7,654,7.3,0,1,1,0,0,0,1,0,0.0,0.14,0.14
+Giuliano Simeone,ARG,MF,Atlético Madrid,23,16,13,1212,13.5,5,3,8,5,0,0,1,0,0.37,0.22,0.59
+Unai Simón,ESP,GK,Athletic Club,29,14,14,1260,14.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Antonio Sivera,ESP,GK,Alavés,30,15,15,1350,15.0,0,1,1,0,0,0,2,0,0.0,0.07,0.07
+Carlos Soler,ESP,MF,Real Sociedad,29,14,12,1032,11.5,1,3,4,0,1,1,0,0,0.09,0.26,0.35
+David Soria,ESP,GK,Getafe,33,15,15,1350,15.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Mario Soriano,ESP,MF,Dep. A Coruña,24,15,13,1117,12.4,2,2,4,2,0,0,1,0,0.16,0.16,0.32
+Hugo Sotelo,ESP,MF,Levante,22,5,2,145,1.6,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Carl Starfelt,SWE,DF,Celta Vigo,31,3,2,219,2.4,1,0,1,1,0,0,1,0,0.41,0.0,0.41
+Lucas Stassin,BEL,FW,Sevilla,22,10,8,663,7.4,1,2,3,1,0,0,0,0,0.14,0.27,0.41
+Denis Suárez,ESP,MF,Alavés,32,13,8,716,8.0,1,0,1,1,0,0,1,0,0.13,0.0,0.13
+Gabriel Suazo,CHI,DF,Sevilla,29,15,15,1346,15.0,1,0,1,1,0,0,3,0,0.07,0.0,0.07
+Luka Sučić,CRO,MFFW,Real Sociedad,24,15,14,1224,13.6,6,0,6,6,0,0,3,0,0.44,0.0,0.44
+Williot Swedberg,SWE,FW,Celta Vigo,22,14,7,643,7.1,1,2,3,1,0,0,1,0,0.14,0.28,0.42
+Wojciech Szczęsny,POL,GK,Barcelona,36,1,0,45,0.5,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Alexander Sørloth,NOR,FWMF,Atlético Madrid,31,5,0,113,1.3,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Axel Tapé,FRA,MF,Levante,19,1,0,29,0.3,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+César Tárrega,ESP,DF,Valencia,24,12,11,960,10.7,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Aurélien Tchouaméni,FRA,MF,Real Madrid,26,11,10,794,8.8,0,1,1,0,0,0,3,1,0.0,0.11,0.11
+Nahuel Tenaglia,ARG,DF,Alavés,30,15,15,1305,14.5,1,0,1,1,0,0,3,0,0.07,0.0,0.07
+Ramón Terrats,ESP,MF,Getafe,26,14,13,1066,11.8,1,0,1,1,0,0,5,0,0.08,0.0,0.08
+Cheikh Thiam,SEN,MF,Villarreal,21,1,0,1,0.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Jeremy Toljan,GER,DF,Levante,32,12,7,634,7.0,0,1,1,0,0,0,2,0,0.0,0.14,0.14
+Lucas Torró,ESP,MF,Osasuna,32,12,6,594,6.6,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Adama Traoré,ESP,FWMF,Dep. A Coruña,30,11,0,356,4.0,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Heorhii Tsitaishvili,GEO,MFDF,Rayo Vallecano,26,11,4,523,5.8,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Kareem Tunde,ESP,MF,Levante,21,1,0,15,0.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Beñat Turrientes,ESP,MF,Real Sociedad,24,11,7,580,6.4,1,0,1,1,0,0,2,0,0.16,0.0,0.16
+Filip Ugrinic,SUI,MF,Valencia,27,14,8,723,8.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Enes Ünal,TUR,FW,Getafe,29,14,11,1056,11.7,2,1,3,2,0,0,4,0,0.17,0.09,0.26
+Robbie Ure,SCO,FW,Sevilla,22,14,6,622,6.9,1,2,3,1,0,0,2,0,0.14,0.29,0.43
+Óscar Valentín,ESP,MF,Rayo Vallecano,32,11,5,478,5.3,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Nicolás Valentini,ARG,DF,Alavés,25,9,6,567,6.3,0,0,0,0,0,0,2,0,0.0,0.0,0.0
+Germán Valera,ESP,FWDF,Elche,24,15,15,1243,13.8,2,1,3,2,0,0,2,0,0.14,0.07,0.22
+Andrés Vallecillo,ESP,MF,Racing Sant,20,1,0,1,0.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Álvaro Vallés,ESP,GK,Real Betis,29,15,15,1350,15.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Jean Valou,CIV,DF,Getafe,19,5,4,288,3.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Federico Valverde,URU,MFDF,Real Madrid,28,15,14,1191,13.2,1,2,3,1,0,0,0,0,0.08,0.15,0.23
+Ruben Vargas,SUI,MF,Sevilla,28,8,5,394,4.4,3,0,3,3,0,1,1,0,0.69,0.0,0.69
+José Luis García Vayá,ESP,DFMF,Valencia,28,15,15,1276,14.2,2,0,2,0,2,2,4,0,0.14,0.0,0.14
+Jesus Vazquez,ESP,DF,Valencia,23,10,4,367,4.1,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Renato Veiga,POR,DF,Villarreal,23,13,13,1130,12.6,0,1,1,0,0,0,4,0,0.0,0.08,0.08
+Jozhua Vertrouwd,NED,DF,Rayo Vallecano,22,5,2,192,2.1,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Iñigo Vicente,ESP,MF,Racing Sant,28,15,14,1232,13.7,0,4,4,0,0,0,4,0,0.0,0.29,0.29
+Asier Villalibre,ESP,FW,Racing Sant,29,10,3,302,3.4,0,1,1,0,0,0,0,0,0.0,0.3,0.3
+Gonzalo Villar,ESP,MF,Elche,28,14,14,1087,12.1,0,1,1,0,0,0,4,0,0.0,0.08,0.08
+Diego Villares,ESP,MF,Dep. A Coruña,30,9,3,400,4.4,1,0,1,1,0,0,1,0,0.23,0.0,0.23
+Daniel Vivian,ESP,DF,Athletic Club,27,3,3,270,3.0,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Jesús Vizcay,ESP,FW,Athletic Club,21,3,0,17,0.2,0,0,0,0,0,0,0,0,0.0,0.0,0.0
+Odysseas Vlachodimos,GRE,GK,Sevilla,32,15,15,1350,15.0,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Iñaki Williams,GHA,FWMF,Athletic Club,32,14,13,1027,11.4,2,3,5,2,0,0,2,0,0.18,0.26,0.44
+Nico Williams,ESP,MF,Athletic Club,24,13,10,884,9.8,3,2,5,3,0,0,2,0,0.31,0.2,0.51
+Lamine Yamal,ESP,FWMF,Barcelona,19,15,15,1232,13.7,12,11,23,11,1,3,4,0,0.88,0.8,1.68
+Rockson Yeboah,GHA,DF,Osasuna,22,3,2,211,2.3,0,0,0,0,0,0,1,0,0.0,0.0,0.0
+Yassir Zabiri,MAR,FW,Racing Sant,21,15,12,1064,11.8,12,0,12,12,0,0,4,0,1.02,0.0,1.02
+Arsen Zakharyan,RUS,FW,Real Sociedad,23,9,1,146,1.6,1,0,1,1,0,0,0,0,0.62,0.0,0.62
+Bryan Zaragoza,ESP,MF,Espanyol,25,10,6,528,5.9,1,1,2,1,0,0,2,0,0.17,0.17,0.34
+Igor Zubeldia,ESP,DF,Real Sociedad,29,11,7,748,8.3,0,0,0,0,0,0,5,0,0.0,0.0,0.0
