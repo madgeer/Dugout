@@ -77,7 +77,7 @@ Aturan Ketat:
 
 
 def router_node(state: DugoutState) -> dict:
-    llm = ChatGroq(model="llama-3.3-70b-versatile", temperature=0)
+    llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0)
     structured_llm = llm.with_structured_output(RouteDecision)
     decision: RouteDecision = structured_llm.invoke(
         [
@@ -99,8 +99,22 @@ def router_node(state: DugoutState) -> dict:
     }
 
 
+def _extract_text(content) -> str:
+    if isinstance(content, str):
+        return content
+    if isinstance(content, list):
+        parts = []
+        for item in content:
+            if isinstance(item, str):
+                parts.append(item)
+            elif isinstance(item, dict) and "text" in item:
+                parts.append(item["text"])
+        return "\n".join(parts)
+    return str(content)
+
+
 def pundit_node(state: DugoutState) -> dict:
-    llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0.3)
+    llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite", temperature=0.3)
 
     context_parts = []
     if state.get("rules_result"):
@@ -124,4 +138,4 @@ def pundit_node(state: DugoutState) -> dict:
             HumanMessage(content=prompt),
         ]
     )
-    return {"final_answer": response.content}
+    return {"final_answer": _extract_text(response.content)}

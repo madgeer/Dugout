@@ -4,7 +4,7 @@ from src.graph import dugout_app
 
 st.set_page_config(page_title="DugoutAI — Football Analyst", page_icon="⚽", layout="wide")
 st.title("⚽ DugoutAI — Multi-Agent RAG Football Analyst")
-st.caption("Didukung oleh Groq (Router), IFAB Laws RAG, La Liga Stats, DuckDuckGo News, dan Gemini 2.5 Flash (Pundit).")
+st.caption("Didukung oleh Groq (Router), IFAB Laws RAG, La Liga Stats, DuckDuckGo News, dan Gemini (Pundit).")
 
 if "messages" not in st.session_state:
     st.session_state.messages = []
