@@ -3,12 +3,10 @@ from typing import TypedDict
 
 class DugoutState(TypedDict, total=False):
     question: str
+    chat_history: list[dict]
     active_agents: list[str]
     rules_query: str | None
-    stats_query_type: str | None
-    stats_league: str | None
-    stats_target: str | None
-    stats_metric: str | None
+    stats_queries: list[dict]
     news_query: str | None
     routing_reasoning: str
     rules_result: str

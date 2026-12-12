@@ -10,6 +10,56 @@ from src.state import DugoutState
 load_dotenv()
 
 
+StatsMetric = Literal[
+    "goals",
+    "assists",
+    "goals_assists",
+    "total_shots",
+    "shots_on_target",
+    "shot_accuracy",
+    "goal_conversion",
+    "offsides",
+    "fouls_committed",
+    "fouls_suffered",
+    "yellow_cards",
+    "red_cards",
+    "own_goals",
+    "goals_per_mp",
+    "assists_per_mp",
+    "goals_assists_per_mp",
+    "saves",
+    "shots_faced",
+    "goals_conceded",
+    "save_pct",
+    "mp",
+    "starts",
+    "sub_ins",
+    "age",
+]
+
+
+class StatsQuery(BaseModel):
+    query_type: Literal[
+        "standings", "player_detail", "team_top_players", "league_leaderboard"
+    ] = Field(
+        description="Tipe kueri statistik Top 5 Liga Eropa.",
+    )
+    league: Literal[
+        "La Liga", "Premier League", "Serie A", "Bundesliga", "Ligue 1"
+    ] | None = Field(
+        default=None,
+        description="Filter liga spesifik ('La Liga', 'Premier League', 'Serie A', 'Bundesliga', 'Ligue 1'). Kosongkan (None) jika lintas liga / Top 5 Eropa.",
+    )
+    target: str | None = Field(
+        default=None,
+        description="Nama tim atau pemain target (contoh: 'Barcelona', 'Arsenal', 'Mbappé', 'Haaland').",
+    )
+    metric: StatsMetric | None = Field(
+        default="goals",
+        description="Metrik statistik untuk sorting leaderboard atau top pemain.",
+    )
+
+
 class RouteDecision(BaseModel):
     agents: list[Literal["rules", "stats", "news"]] = Field(
         description="Daftar agen spesialis yang perlu dipanggil untuk menjawab pertanyaan."
@@ -18,50 +68,9 @@ class RouteDecision(BaseModel):
         default=None,
         description="Kueri pencarian bahasa Inggris yang ringkas untuk IFAB Laws of the Game jika 'rules' aktif.",
     )
-    stats_query_type: Literal[
-        "standings", "player_detail", "team_top_players", "league_leaderboard"
-    ] | None = Field(
-        default=None,
-        description="Tipe kueri statistik Top 5 Liga Eropa jika 'stats' aktif.",
-    )
-    stats_league: Literal[
-        "La Liga", "Premier League", "Serie A", "Bundesliga", "Ligue 1"
-    ] | None = Field(
-        default=None,
-        description="Filter liga spesifik ('La Liga', 'Premier League', 'Serie A', 'Bundesliga', 'Ligue 1'). Kosongkan (None) jika pertanyaan bersifat lintas liga / Top 5 Eropa atau tidak menyebut liga.",
-    )
-    stats_target: str | None = Field(
-        default=None,
-        description="Nama tim atau nama pemain target untuk kueri statistik (contoh: 'Barcelona', 'Arsenal', 'Mbappé', 'Haaland').",
-    )
-    stats_metric: Literal[
-        "goals",
-        "assists",
-        "goals_assists",
-        "total_shots",
-        "shots_on_target",
-        "shot_accuracy",
-        "goal_conversion",
-        "offsides",
-        "fouls_committed",
-        "fouls_suffered",
-        "yellow_cards",
-        "red_cards",
-        "own_goals",
-        "goals_per_mp",
-        "assists_per_mp",
-        "goals_assists_per_mp",
-        "saves",
-        "shots_faced",
-        "goals_conceded",
-        "save_pct",
-        "mp",
-        "starts",
-        "sub_ins",
-        "age",
-    ] | None = Field(
-        default="goals",
-        description="Metrik statistik untuk sorting leaderboard atau top pemain.",
+    stats_queries: list[StatsQuery] = Field(
+        default_factory=list,
+        description="Daftar kueri statistik jika 'stats' aktif. Boleh lebih dari 1 untuk perbandingan (misal Haaland vs Mbappé, atau klasemen + top skor sekaligus).",
     )
     news_query: str | None = Field(
         default=None,
@@ -73,9 +82,9 @@ class RouteDecision(BaseModel):
 
 
 ROUTER_SYSTEM_PROMPT = """Kamu adalah Router Agent untuk DugoutAI, analis sepak bola multi-agen.
-Tentukan agen mana saja yang harus aktif berdasarkan pertanyaan pengguna:
+Tentukan agen mana saja yang harus aktif berdasarkan pertanyaan pengguna (dan riwayat percakapan terakhir jika ada, untuk memahami pertanyaan follow-up seperti 'dia', 'mereka', 'kalau assist-nya?'):
 1. "rules": pertanyaan tentang peraturan resmi sepak bola (IFAB Laws of the Game: offside, handball, kartu merah/kuning, penalti, VAR, pelanggaran, dll.). Jika aktif, buat `rules_query` dalam bahasa Inggris agar cocok dengan dokumen IFAB.
-2. "stats": pertanyaan tentang klasemen atau statistik pemain Top 5 Liga Eropa (La Liga, Premier League, Serie A, Bundesliga, Ligue 1) termasuk gol, assist, tembakan (total_shots, shots_on_target, shot_accuracy), pelanggaran (fouls_committed, fouls_suffered), offside, kartu, maupun statistik kiper (saves, shots_faced, goals_conceded, save_pct). Jika aktif, isi `stats_query_type`, `stats_league` (kosongkan jika lintas liga), `stats_target` (jika menyebut tim/pemain tertentu), dan `stats_metric`.
+2. "stats": pertanyaan tentang klasemen atau statistik pemain Top 5 Liga Eropa (La Liga, Premier League, Serie A, Bundesliga, Ligue 1) termasuk gol, assist, tembakan (total_shots, shots_on_target, shot_accuracy, goal_conversion), pelanggaran (fouls_committed, fouls_suffered), offside, kartu, maupun statistik kiper (saves, shots_faced, goals_conceded, save_pct). Jika aktif, isi `stats_queries` (boleh >1 item jika pengguna membandingkan beberapa pemain/tim/liga atau meminta klasemen sekaligus leaderboard).
 3. "news": pertanyaan tentang berita terbaru, cedera terkini, rumor transfer, jadwal/hasil pertandingan terbaru, atau konteks terkini di luar data statis. Jika aktif, isi `news_query`.
 
 Pertanyaan gabungan boleh mengaktifkan lebih dari satu agen sekaligus. Jika pertanyaan umum tentang sepak bola tanpa butuh data spesifik, pilih agen yang paling relevan."""
@@ -90,22 +99,41 @@ Aturan Ketat:
 - Sertakan rujukan halaman IFAB jika membahas aturan, dan sajikan statistik penting secara rapi (bullet points atau tabel ringkas)."""
 
 
+def _format_history(history: list[dict] | None, max_turns: int = 6) -> str:
+    if not history:
+        return ""
+    recent = history[-max_turns:]
+    lines = []
+    for msg in recent:
+        role = "User" if msg.get("role") == "user" else "DugoutAI"
+        content = str(msg.get("content", "")).strip()
+        if len(content) > 400:
+            content = content[:400] + "..."
+        lines.append(f"{role}: {content}")
+    return "\n".join(lines)
+
+
 def router_node(state: DugoutState) -> dict:
     llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0)
     structured_llm = llm.with_structured_output(RouteDecision)
+    history_text = _format_history(state.get("chat_history"))
+    user_prompt = state["question"]
+    if history_text:
+        user_prompt = (
+            f"Riwayat Percakapan Terakhir:\n{history_text}\n\n"
+            f"Pertanyaan Pengguna Saat Ini:\n{state['question']}"
+        )
+
     decision: RouteDecision = structured_llm.invoke(
         [
             SystemMessage(content=ROUTER_SYSTEM_PROMPT),
-            HumanMessage(content=state["question"]),
+            HumanMessage(content=user_prompt),
         ]
     )
     return {
         "active_agents": decision.agents,
         "rules_query": decision.rules_query,
-        "stats_query_type": decision.stats_query_type,
-        "stats_league": decision.stats_league,
-        "stats_target": decision.stats_target,
-        "stats_metric": decision.stats_metric,
+        "stats_queries": [q.model_dump() for q in decision.stats_queries],
         "news_query": decision.news_query,
         "routing_reasoning": decision.reasoning,
         "rules_result": "",
@@ -140,8 +168,11 @@ def pundit_node(state: DugoutState) -> dict:
         context_parts.append(f"### Hasil News Agent (DuckDuckGo)\n{state['news_result']}")
 
     context_text = "\n\n".join(context_parts) if context_parts else "Tidak ada data tambahan dari agen spesialis."
+    history_text = _format_history(state.get("chat_history"))
+    history_block = f"Riwayat Percakapan Terakhir:\n{history_text}\n\n" if history_text else ""
 
     prompt = (
+        f"{history_block}"
         f"Pertanyaan Pengguna:\n{state['question']}\n\n"
         f"Data dari Agen Spesialis:\n{context_text}\n\n"
         "Berikan analisis lengkap dan tajam dalam bahasa Indonesia."

@@ -1,5 +1,6 @@
 from functools import lru_cache
 from pathlib import Path
+import unicodedata
 import chromadb
 import pandas as pd
 from duckduckgo_search import DDGS
@@ -59,10 +60,81 @@ LEAGUE_ALIASES = {
 }
 
 
+TEAM_ALIASES = {
+    "barca": "Barcelona",
+    "fcb": "Barcelona",
+    "real": "Real Madrid",
+    "madrid": "Real Madrid",
+    "los blancos": "Real Madrid",
+    "atleti": "Atlético Madrid",
+    "atletico": "Atlético Madrid",
+    "atletico madrid": "Atlético Madrid",
+    "betis": "Real Betis",
+    "sociedad": "Real Sociedad",
+    "la real": "Real Sociedad",
+    "bilbao": "Athletic Club",
+    "athletic bilbao": "Athletic Club",
+    "depor": "Dep. A Coruña",
+    "psg": "Paris Saint-Germain",
+    "paris": "Paris Saint-Germain",
+    "man city": "Manchester City",
+    "city": "Manchester City",
+    "mcfc": "Manchester City",
+    "man utd": "Manchester United",
+    "man united": "Manchester United",
+    "mu": "Manchester United",
+    "mufc": "Manchester United",
+    "spurs": "Tottenham Hotspur",
+    "tottenham": "Tottenham Hotspur",
+    "gunners": "Arsenal",
+    "wolves": "Wolverhampton Wanderers",
+    "newcastle": "Newcastle United",
+    "west ham": "West Ham United",
+    "inter": "Internazionale",
+    "inter milan": "Internazionale",
+    "milan": "AC Milan",
+    "juve": "Juventus",
+    "roma": "AS Roma",
+    "bayern": "Bayern Munich",
+    "bvb": "Borussia Dortmund",
+    "dortmund": "Borussia Dortmund",
+    "leverkusen": "Bayer Leverkusen",
+    "bayer": "Bayer Leverkusen",
+    "leipzig": "RB Leipzig",
+    "frankfurt": "Eintracht Frankfurt",
+    "marseille": "Marseille",
+    "om": "Marseille",
+    "lyon": "Lyon",
+    "ol": "Lyon",
+    "monaco": "AS Monaco",
+}
+
+
+def _strip_accents(text: str) -> str:
+    """Lowercase and strip diacritics/accents for accent-insensitive matching."""
+    if not isinstance(text, str):
+        text = str(text)
+    normalized = unicodedata.normalize("NFKD", text)
+    return "".join(ch for ch in normalized if not unicodedata.combining(ch)).lower().strip()
+
+
+def _resolve_team_alias(target: str) -> str:
+    key = _strip_accents(target)
+    return TEAM_ALIASES.get(key, target.strip())
+
+
+def _series_contains_norm(series: pd.Series, query: str) -> pd.Series:
+    """Accent- and case-insensitive substring match on a pandas Series."""
+    q = _strip_accents(query)
+    if not q:
+        return pd.Series(True, index=series.index)
+    return series.fillna("").astype(str).map(_strip_accents).str.contains(q, regex=False)
+
+
 def _normalize_league(league: str | None) -> str | None:
     if not league:
         return None
-    key = league.strip().lower()
+    key = _strip_accents(league)
     if key in ("all", "semua", "top 5", "top5", "lintas liga"):
         return None
     return LEAGUE_ALIASES.get(key, league.strip())
@@ -139,9 +211,12 @@ def query_stats(
     if qtype == "standings":
         df = pd.read_csv(STATS_DIR / "standings.csv")
         if norm_league and "league" in df.columns:
-            df = df[df["league"].str.contains(norm_league, case=False, na=False)]
+            df = df[_series_contains_norm(df["league"], norm_league)]
         if target:
-            filtered = df[df["team"].str.contains(target, case=False, na=False)]
+            resolved_team = _resolve_team_alias(target)
+            filtered = df[_series_contains_norm(df["team"], resolved_team)]
+            if filtered.empty and resolved_team != target:
+                filtered = df[_series_contains_norm(df["team"], target)]
             if filtered.empty:
                 scope = f" di {norm_league}" if norm_league else ""
                 return f"Tim '{target}' tidak ditemukan di klasemen{scope}."
@@ -151,7 +226,7 @@ def query_stats(
             if df.empty:
                 return f"Liga '{league}' tidak ditemukan di dataset klasemen."
             return f"**Klasemen {norm_league}**\n\n{_df_to_markdown(df)}"
-        # Cross-league: show top 3 from each league by default or top_n overall by pts_per_mp
+        # Cross-league: show top_n overall by pts_per_mp
         if "league" in df.columns:
             top_df = df.sort_values(by=["pts_per_mp", "gd", "gf"], ascending=[False, False, False]).head(top_n)
             return f"**Perbandingan Klasemen Top {top_n} Tim Lintas Liga (Top 5 Eropa)**\n\n{_df_to_markdown(top_df)}"
@@ -159,7 +234,7 @@ def query_stats(
 
     df_players = pd.read_csv(STATS_DIR / "player_stats.csv")
     if norm_league and "league" in df_players.columns:
-        df_players = df_players[df_players["league"].str.contains(norm_league, case=False, na=False)]
+        df_players = df_players[_series_contains_norm(df_players["league"], norm_league)]
 
     # Pilih kolom display yang ringkas namun relevan dengan metrik
     display_cols = [
@@ -214,7 +289,7 @@ def query_stats(
         if not target:
             top_df = df_players.sort_values(by=[chosen_metric, tie_col], ascending=[False, False]).head(top_n)
             return f"**Statistik Pemain {scope_label} (Top {top_n} by `{chosen_metric}`)**\n\n{_df_to_markdown(top_df[display_cols])}"
-        filtered = df_players[df_players["player"].str.contains(target, case=False, na=False)]
+        filtered = df_players[_series_contains_norm(df_players["player"], target)]
         if filtered.empty:
             return f"Pemain '{target}' tidak ditemukan di dataset statistik {scope_label}."
         detail_cols = [c for c in [
@@ -228,7 +303,10 @@ def query_stats(
 
     if qtype == "team_top_players":
         if target:
-            filtered = df_players[df_players["team"].str.contains(target, case=False, na=False)]
+            resolved_team = _resolve_team_alias(target)
+            filtered = df_players[_series_contains_norm(df_players["team"], resolved_team)]
+            if filtered.empty and resolved_team != target:
+                filtered = df_players[_series_contains_norm(df_players["team"], target)]
             if filtered.empty:
                 return f"Tim '{target}' tidak ditemukan di dataset pemain {scope_label}."
         else:

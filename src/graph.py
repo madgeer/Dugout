@@ -11,13 +11,20 @@ def rules_node(state: DugoutState) -> dict:
 
 
 def stats_node(state: DugoutState) -> dict:
-    result = query_stats(
-        query_type=state.get("stats_query_type"),
-        target=state.get("stats_target"),
-        metric=state.get("stats_metric"),
-        league=state.get("stats_league"),
-    )
-    return {"stats_result": result}
+    queries = state.get("stats_queries") or []
+    if not queries:
+        return {"stats_result": query_stats(query_type="standings")}
+    parts = []
+    for q in queries:
+        parts.append(
+            query_stats(
+                query_type=q.get("query_type"),
+                target=q.get("target"),
+                metric=q.get("metric"),
+                league=q.get("league"),
+            )
+        )
+    return {"stats_result": "\n\n---\n\n".join(parts)}
 
 
 def news_node(state: DugoutState) -> dict:
