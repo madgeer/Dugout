@@ -15,20 +15,57 @@ VALID_PLAYER_METRICS = {
     "goals",
     "assists",
     "goals_assists",
-    "non_penalty_goals",
-    "pk_scored",
-    "pk_attempted",
+    "total_shots",
+    "shots_on_target",
+    "shot_accuracy",
+    "goal_conversion",
+    "offsides",
+    "fouls_committed",
+    "fouls_suffered",
     "yellow_cards",
     "red_cards",
-    "minutes",
-    "nineties",
-    "goals_per_90",
-    "assists_per_90",
-    "goals_assists_per_90",
+    "own_goals",
+    "goals_per_mp",
+    "assists_per_mp",
+    "goals_assists_per_mp",
+    "saves",
+    "shots_faced",
+    "goals_conceded",
+    "save_pct",
     "mp",
     "starts",
+    "sub_ins",
     "age",
 }
+
+LEAGUE_ALIASES = {
+    "la liga": "La Liga",
+    "laliga": "La Liga",
+    "spanish la liga": "La Liga",
+    "spain": "La Liga",
+    "premier league": "Premier League",
+    "epl": "Premier League",
+    "liga inggris": "Premier League",
+    "england": "Premier League",
+    "serie a": "Serie A",
+    "liga italia": "Serie A",
+    "italy": "Serie A",
+    "bundesliga": "Bundesliga",
+    "liga jerman": "Bundesliga",
+    "germany": "Bundesliga",
+    "ligue 1": "Ligue 1",
+    "liga prancis": "Ligue 1",
+    "france": "Ligue 1",
+}
+
+
+def _normalize_league(league: str | None) -> str | None:
+    if not league:
+        return None
+    key = league.strip().lower()
+    if key in ("all", "semua", "top 5", "top5", "lintas liga"):
+        return None
+    return LEAGUE_ALIASES.get(key, league.strip())
 
 
 @lru_cache(maxsize=1)
@@ -92,60 +129,117 @@ def query_stats(
     target: str | None = None,
     metric: str | None = None,
     top_n: int = 10,
+    league: str | None = None,
 ) -> str:
-    """Deterministic Pandas queries over La Liga standings and player_stats CSVs."""
+    """Deterministic Pandas queries over Top 5 European leagues standings and player_stats CSVs."""
     qtype = query_type or "standings"
     chosen_metric = metric if metric in VALID_PLAYER_METRICS else "goals"
+    norm_league = _normalize_league(league)
 
     if qtype == "standings":
         df = pd.read_csv(STATS_DIR / "standings.csv")
+        if norm_league and "league" in df.columns:
+            df = df[df["league"].str.contains(norm_league, case=False, na=False)]
         if target:
             filtered = df[df["team"].str.contains(target, case=False, na=False)]
             if filtered.empty:
-                return f"Tim '{target}' tidak ditemukan di klasemen La Liga."
-            return f"**Klasemen La Liga (Filter: {target})**\n\n{_df_to_markdown(filtered)}"
-        return f"**Klasemen La Liga**\n\n{_df_to_markdown(df)}"
+                scope = f" di {norm_league}" if norm_league else ""
+                return f"Tim '{target}' tidak ditemukan di klasemen{scope}."
+            label = f"{norm_league} - " if norm_league else "Top 5 Liga Eropa - "
+            return f"**Klasemen {label}Filter: {target}**\n\n{_df_to_markdown(filtered)}"
+        if norm_league:
+            if df.empty:
+                return f"Liga '{league}' tidak ditemukan di dataset klasemen."
+            return f"**Klasemen {norm_league}**\n\n{_df_to_markdown(df)}"
+        # Cross-league: show top 3 from each league by default or top_n overall by pts_per_mp
+        if "league" in df.columns:
+            top_df = df.sort_values(by=["pts_per_mp", "gd", "gf"], ascending=[False, False, False]).head(top_n)
+            return f"**Perbandingan Klasemen Top {top_n} Tim Lintas Liga (Top 5 Eropa)**\n\n{_df_to_markdown(top_df)}"
+        return f"**Klasemen Liga**\n\n{_df_to_markdown(df)}"
 
     df_players = pd.read_csv(STATS_DIR / "player_stats.csv")
+    if norm_league and "league" in df_players.columns:
+        df_players = df_players[df_players["league"].str.contains(norm_league, case=False, na=False)]
+
+    # Pilih kolom display yang ringkas namun relevan dengan metrik
     display_cols = [
+        "league",
         "player",
         "team",
         "pos",
         "mp",
-        "minutes",
         "goals",
         "assists",
         "goals_assists",
-        "goals_per_90",
+        "total_shots",
+        "shots_on_target",
         "yellow_cards",
         "red_cards",
     ]
-    if chosen_metric not in display_cols and chosen_metric in df_players.columns:
+    if chosen_metric in ("saves", "shots_faced", "goals_conceded", "save_pct"):
+        display_cols = [
+            "league",
+            "player",
+            "team",
+            "mp",
+            "saves",
+            "shots_faced",
+            "goals_conceded",
+            "save_pct",
+        ]
+    elif chosen_metric not in display_cols and chosen_metric in df_players.columns:
         display_cols.append(chosen_metric)
+
+    display_cols = [c for c in display_cols if c in df_players.columns]
+    tie_col = "mp" if "mp" in df_players.columns else chosen_metric
+    scope_label = norm_league or "Top 5 Liga Eropa"
+
+    # Hindari kiper dengan jumlah tembakan sangat kecil saat sort save_pct
+    if chosen_metric == "save_pct" and "saves" in df_players.columns and "goals_conceded" in df_players.columns:
+        gk_df = df_players[(df_players["pos"] == "GK") & ((df_players["saves"] + df_players["goals_conceded"]) >= 15)]
+        if not gk_df.empty:
+            df_players = gk_df
+    # Hindari pemain dengan total_shots sangat kecil saat sort akurasi/konversi
+    elif chosen_metric in ("shot_accuracy", "goal_conversion") and "total_shots" in df_players.columns:
+        sh_df = df_players[df_players["total_shots"] >= 5]
+        if not sh_df.empty:
+            df_players = sh_df
+    # Hindari sampel terlalu kecil untuk per_mp
+    elif chosen_metric in ("goals_per_mp", "assists_per_mp", "goals_assists_per_mp") and "mp" in df_players.columns:
+        mp_df = df_players[df_players["mp"] >= 3]
+        if not mp_df.empty:
+            df_players = mp_df
 
     if qtype == "player_detail":
         if not target:
-            top_df = df_players.sort_values(by=chosen_metric, ascending=False).head(top_n)
-            return f"**Statistik Pemain (Top {top_n} by {chosen_metric})**\n\n{_df_to_markdown(top_df[display_cols])}"
+            top_df = df_players.sort_values(by=[chosen_metric, tie_col], ascending=[False, False]).head(top_n)
+            return f"**Statistik Pemain {scope_label} (Top {top_n} by `{chosen_metric}`)**\n\n{_df_to_markdown(top_df[display_cols])}"
         filtered = df_players[df_players["player"].str.contains(target, case=False, na=False)]
         if filtered.empty:
-            return f"Pemain '{target}' tidak ditemukan di dataset statistik La Liga."
-        return f"**Detail Statistik Pemain ({target})**\n\n{_df_to_markdown(filtered[display_cols])}"
+            return f"Pemain '{target}' tidak ditemukan di dataset statistik {scope_label}."
+        detail_cols = [c for c in [
+            "league", "player", "team", "pos", "nation", "age", "mp", "starts", "sub_ins",
+            "goals", "assists", "goals_assists", "goals_per_mp", "assists_per_mp",
+            "total_shots", "shots_on_target", "shot_accuracy", "goal_conversion",
+            "offsides", "fouls_committed", "fouls_suffered", "yellow_cards", "red_cards",
+            "saves", "shots_faced", "goals_conceded", "save_pct",
+        ] if c in filtered.columns]
+        return f"**Detail Statistik Pemain ({target})**\n\n{_df_to_markdown(filtered[detail_cols])}"
 
     if qtype == "team_top_players":
         if target:
             filtered = df_players[df_players["team"].str.contains(target, case=False, na=False)]
             if filtered.empty:
-                return f"Tim '{target}' tidak ditemukan di dataset pemain La Liga."
+                return f"Tim '{target}' tidak ditemukan di dataset pemain {scope_label}."
         else:
             filtered = df_players
-        top_df = filtered.sort_values(by=[chosen_metric, "minutes"], ascending=[False, False]).head(top_n)
-        label = target or "Semua Tim"
+        top_df = filtered.sort_values(by=[chosen_metric, tie_col], ascending=[False, False]).head(top_n)
+        label = target or scope_label
         return f"**Top {top_n} Pemain {label} berdasarkan `{chosen_metric}`**\n\n{_df_to_markdown(top_df[display_cols])}"
 
-    # Default: league_leaderboard
-    top_df = df_players.sort_values(by=[chosen_metric, "minutes"], ascending=[False, False]).head(top_n)
-    return f"**Leaderboard La Liga Top {top_n} berdasarkan `{chosen_metric}`**\n\n{_df_to_markdown(top_df[display_cols])}"
+    # Default: league_leaderboard (mendukung 1 liga maupun lintas liga)
+    top_df = df_players.sort_values(by=[chosen_metric, tie_col], ascending=[False, False]).head(top_n)
+    return f"**Leaderboard {scope_label} Top {top_n} berdasarkan `{chosen_metric}`**\n\n{_df_to_markdown(top_df[display_cols])}"
 
 
 def search_news(query: str, max_results: int = 4) -> str:

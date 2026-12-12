@@ -22,28 +22,42 @@ class RouteDecision(BaseModel):
         "standings", "player_detail", "team_top_players", "league_leaderboard"
     ] | None = Field(
         default=None,
-        description="Tipe kueri statistik La Liga jika 'stats' aktif.",
+        description="Tipe kueri statistik Top 5 Liga Eropa jika 'stats' aktif.",
+    )
+    stats_league: Literal[
+        "La Liga", "Premier League", "Serie A", "Bundesliga", "Ligue 1"
+    ] | None = Field(
+        default=None,
+        description="Filter liga spesifik ('La Liga', 'Premier League', 'Serie A', 'Bundesliga', 'Ligue 1'). Kosongkan (None) jika pertanyaan bersifat lintas liga / Top 5 Eropa atau tidak menyebut liga.",
     )
     stats_target: str | None = Field(
         default=None,
-        description="Nama tim atau nama pemain target untuk kueri statistik (contoh: 'Barcelona', 'Mbappé').",
+        description="Nama tim atau nama pemain target untuk kueri statistik (contoh: 'Barcelona', 'Arsenal', 'Mbappé', 'Haaland').",
     )
     stats_metric: Literal[
         "goals",
         "assists",
         "goals_assists",
-        "non_penalty_goals",
-        "pk_scored",
-        "pk_attempted",
+        "total_shots",
+        "shots_on_target",
+        "shot_accuracy",
+        "goal_conversion",
+        "offsides",
+        "fouls_committed",
+        "fouls_suffered",
         "yellow_cards",
         "red_cards",
-        "minutes",
-        "nineties",
-        "goals_per_90",
-        "assists_per_90",
-        "goals_assists_per_90",
+        "own_goals",
+        "goals_per_mp",
+        "assists_per_mp",
+        "goals_assists_per_mp",
+        "saves",
+        "shots_faced",
+        "goals_conceded",
+        "save_pct",
         "mp",
         "starts",
+        "sub_ins",
         "age",
     ] | None = Field(
         default="goals",
@@ -61,7 +75,7 @@ class RouteDecision(BaseModel):
 ROUTER_SYSTEM_PROMPT = """Kamu adalah Router Agent untuk DugoutAI, analis sepak bola multi-agen.
 Tentukan agen mana saja yang harus aktif berdasarkan pertanyaan pengguna:
 1. "rules": pertanyaan tentang peraturan resmi sepak bola (IFAB Laws of the Game: offside, handball, kartu merah/kuning, penalti, VAR, pelanggaran, dll.). Jika aktif, buat `rules_query` dalam bahasa Inggris agar cocok dengan dokumen IFAB.
-2. "stats": pertanyaan tentang klasemen La Liga atau statistik pemain La Liga (gol, assist, menit bermain, kartu, peringkat tim, top skor, dll.). Jika aktif, isi `stats_query_type`, `stats_target` (jika menyebut tim/pemain tertentu), dan `stats_metric`.
+2. "stats": pertanyaan tentang klasemen atau statistik pemain Top 5 Liga Eropa (La Liga, Premier League, Serie A, Bundesliga, Ligue 1) termasuk gol, assist, tembakan (total_shots, shots_on_target, shot_accuracy), pelanggaran (fouls_committed, fouls_suffered), offside, kartu, maupun statistik kiper (saves, shots_faced, goals_conceded, save_pct). Jika aktif, isi `stats_query_type`, `stats_league` (kosongkan jika lintas liga), `stats_target` (jika menyebut tim/pemain tertentu), dan `stats_metric`.
 3. "news": pertanyaan tentang berita terbaru, cedera terkini, rumor transfer, jadwal/hasil pertandingan terbaru, atau konteks terkini di luar data statis. Jika aktif, isi `news_query`.
 
 Pertanyaan gabungan boleh mengaktifkan lebih dari satu agen sekaligus. Jika pertanyaan umum tentang sepak bola tanpa butuh data spesifik, pilih agen yang paling relevan."""
@@ -89,6 +103,7 @@ def router_node(state: DugoutState) -> dict:
         "active_agents": decision.agents,
         "rules_query": decision.rules_query,
         "stats_query_type": decision.stats_query_type,
+        "stats_league": decision.stats_league,
         "stats_target": decision.stats_target,
         "stats_metric": decision.stats_metric,
         "news_query": decision.news_query,
@@ -120,7 +135,7 @@ def pundit_node(state: DugoutState) -> dict:
     if state.get("rules_result"):
         context_parts.append(f"### Hasil Rules Agent (IFAB Laws)\n{state['rules_result']}")
     if state.get("stats_result"):
-        context_parts.append(f"### Hasil Stats Agent (La Liga CSV)\n{state['stats_result']}")
+        context_parts.append(f"### Hasil Stats Agent (Top 5 Liga Eropa CSV)\n{state['stats_result']}")
     if state.get("news_result"):
         context_parts.append(f"### Hasil News Agent (DuckDuckGo)\n{state['news_result']}")
 

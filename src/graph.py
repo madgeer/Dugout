@@ -15,6 +15,7 @@ def stats_node(state: DugoutState) -> dict:
         query_type=state.get("stats_query_type"),
         target=state.get("stats_target"),
         metric=state.get("stats_metric"),
+        league=state.get("stats_league"),
     )
     return {"stats_result": result}
 
