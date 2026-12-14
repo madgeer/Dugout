@@ -7,3 +7,4 @@ chroma_db/
 .streamlit/
 prompt.md
 presentasi.md
+finetune/checkpoints/

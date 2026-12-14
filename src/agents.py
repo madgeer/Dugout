@@ -1,4 +1,7 @@
+import json
+import os
 from typing import Literal
+import urllib.request
 from dotenv import load_dotenv
 from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_google_genai import ChatGoogleGenerativeAI
@@ -84,7 +87,7 @@ class RouteDecision(BaseModel):
 ROUTER_SYSTEM_PROMPT = """Kamu adalah Router Agent untuk DugoutAI, analis sepak bola multi-agen.
 Tentukan agen mana saja yang harus aktif berdasarkan pertanyaan pengguna (dan riwayat percakapan terakhir jika ada, untuk memahami pertanyaan follow-up seperti 'dia', 'mereka', 'kalau assist-nya?'):
 1. "rules": pertanyaan tentang peraturan resmi sepak bola (IFAB Laws of the Game: offside, handball, kartu merah/kuning, penalti, VAR, pelanggaran, dll.). Jika aktif, buat `rules_query` dalam bahasa Inggris agar cocok dengan dokumen IFAB.
-2. "stats": pertanyaan tentang klasemen atau statistik pemain Top 5 Liga Eropa (La Liga, Premier League, Serie A, Bundesliga, Ligue 1) termasuk gol, assist, tembakan (total_shots, shots_on_target, shot_accuracy, goal_conversion), pelanggaran (fouls_committed, fouls_suffered), offside, kartu, maupun statistik kiper (saves, shots_faced, goals_conceded, save_pct). Jika aktif, isi `stats_queries` (boleh >1 item jika pengguna membandingkan beberapa pemain/tim/liga atau meminta klasemen sekaligus leaderboard).
+2. "stats": pertanyaan tentang klasemen atau statistik pemain Top 5 Liga Eropa (La Liga, Premier League, Serie A, Bundesliga, Ligue 1) termasuk gol, assist, tembakan (total_shots, shots_on_target, shot_accuracy, goal_conversion), pelanggaran (fouls_committed, fouls_suffered), offside, kartu, maupun statistik kiper (saves, shots_faced, goals_conceded, save_pct). Jika "stats" aktif, WAJIB isi `stats_queries` minimal 1 item. Satu objek `StatsQuery` hanya untuk 1 nama `target`; untuk membandingkan 2 pemain/tim, buat 2 objek `StatsQuery` terpisah. Untuk `player_detail`, kosongkan `league` (`null`) kecuali pengguna menyebut nama liga secara eksplisit.
 3. "news": pertanyaan tentang berita terbaru, cedera terkini, rumor transfer, jadwal/hasil pertandingan terbaru, atau konteks terkini di luar data statis. Jika aktif, isi `news_query`.
 
 Pertanyaan gabungan boleh mengaktifkan lebih dari satu agen sekaligus. Jika pertanyaan umum tentang sepak bola tanpa butuh data spesifik, pilih agen yang paling relevan."""
@@ -113,9 +116,35 @@ def _format_history(history: list[dict] | None, max_turns: int = 6) -> str:
     return "\n".join(lines)
 
 
+def _route_with_ollama(user_prompt: str) -> RouteDecision:
+    """Call local fine-tuned Qwen router via Ollama /api/chat with JSON schema."""
+    model_name = os.getenv("OLLAMA_ROUTER_MODEL", "dugout-router")
+    base_url = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434").rstrip("/")
+    payload = json.dumps(
+        {
+            "model": model_name,
+            "messages": [
+                {"role": "system", "content": ROUTER_SYSTEM_PROMPT},
+                {"role": "user", "content": user_prompt},
+            ],
+            "stream": False,
+            "format": RouteDecision.model_json_schema(),
+            "keep_alive": "15m",
+            "options": {"temperature": 0, "num_ctx": 2048},
+        }
+    ).encode("utf-8")
+    req = urllib.request.Request(
+        f"{base_url}/api/chat",
+        data=payload,
+        headers={"Content-Type": "application/json"},
+    )
+    with urllib.request.urlopen(req, timeout=120) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    content = data["message"]["content"]
+    return RouteDecision.model_validate_json(content)
+
+
 def router_node(state: DugoutState) -> dict:
-    llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0)
-    structured_llm = llm.with_structured_output(RouteDecision)
     history_text = _format_history(state.get("chat_history"))
     user_prompt = state["question"]
     if history_text:
@@ -124,12 +153,18 @@ def router_node(state: DugoutState) -> dict:
             f"Pertanyaan Pengguna Saat Ini:\n{state['question']}"
         )
 
-    decision: RouteDecision = structured_llm.invoke(
-        [
-            SystemMessage(content=ROUTER_SYSTEM_PROMPT),
-            HumanMessage(content=user_prompt),
-        ]
-    )
+    provider = os.getenv("ROUTER_PROVIDER", "groq").strip().lower()
+    if provider == "ollama":
+        decision = _route_with_ollama(user_prompt)
+    else:
+        llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0)
+        structured_llm = llm.with_structured_output(RouteDecision)
+        decision = structured_llm.invoke(
+            [
+                SystemMessage(content=ROUTER_SYSTEM_PROMPT),
+                HumanMessage(content=user_prompt),
+            ]
+        )
     return {
         "active_agents": decision.agents,
         "rules_query": decision.rules_query,

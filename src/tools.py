@@ -1,5 +1,6 @@
 from functools import lru_cache
 from pathlib import Path
+import re
 import unicodedata
 import chromadb
 import pandas as pd
@@ -285,11 +286,28 @@ def query_stats(
         if not mp_df.empty:
             df_players = mp_df
 
-    if qtype == "player_detail":
+    if qtype == "player_detail" or (qtype == "league_leaderboard" and target):
         if not target:
             top_df = df_players.sort_values(by=[chosen_metric, tie_col], ascending=[False, False]).head(top_n)
             return f"**Statistik Pemain {scope_label} (Top {top_n} by `{chosen_metric}`)**\n\n{_df_to_markdown(top_df[display_cols])}"
-        filtered = df_players[_series_contains_norm(df_players["player"], target)]
+        # Dukung jika Router menggabung beberapa nama di satu target (mis. "Haaland, Mbappe" atau "Haaland vs Mbappe")
+        sub_targets = [t.strip() for t in re.split(r"\s*(?:,|&|\bvs\.?\b|\bdan\b|\band\b)\s*", target, flags=re.IGNORECASE) if t.strip()]
+        if not sub_targets:
+            sub_targets = [target]
+
+        def _match_players(df_src: pd.DataFrame) -> pd.DataFrame:
+            mask = pd.Series(False, index=df_src.index)
+            for st_name in sub_targets:
+                mask = mask | _series_contains_norm(df_src["player"], st_name)
+            return df_src[mask]
+
+        filtered = _match_players(df_players)
+        # Fallback lintas liga jika LLM salah menebak liga pemain (misal mengira Mbappe masih di Ligue 1 atau Haaland di La Liga)
+        if (filtered.empty or len(filtered) < len(sub_targets)) and norm_league and "league" in df_players.columns:
+            all_players = pd.read_csv(STATS_DIR / "player_stats.csv")
+            filtered_all = _match_players(all_players)
+            if len(filtered_all) > len(filtered):
+                filtered = filtered_all
         if filtered.empty:
             return f"Pemain '{target}' tidak ditemukan di dataset statistik {scope_label}."
         detail_cols = [c for c in [
