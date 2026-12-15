@@ -116,21 +116,34 @@ def _format_history(history: list[dict] | None, max_turns: int = 6) -> str:
     return "\n".join(lines)
 
 
+OLLAMA_JSON_GUIDE = """
+Keluarkan HANYA JSON valid dengan struktur persis berikut:
+{
+  "agents": ["stats" | "rules" | "news"],
+  "rules_query": string atau null,
+  "stats_queries": [
+    {"query_type": "standings" | "player_detail" | "team_top_players" | "league_leaderboard", "league": "La Liga" | "Premier League" | "Serie A" | "Bundesliga" | "Ligue 1" | null, "target": string atau null, "metric": "goals" | "assists" | "goals_assists" | "total_shots" | "shots_on_target" | "shot_accuracy" | "goal_conversion" | "offsides" | "fouls_committed" | "fouls_suffered" | "yellow_cards" | "red_cards" | "own_goals" | "goals_per_mp" | "assists_per_mp" | "goals_assists_per_mp" | "saves" | "shots_faced" | "goals_conceded" | "save_pct" | "mp" | "starts" | "sub_ins" | "age"}
+  ],
+  "news_query": string atau null,
+  "reasoning": "alasan singkat"
+}"""
+
+
 def _route_with_ollama(user_prompt: str) -> RouteDecision:
-    """Call local fine-tuned Qwen router via Ollama /api/chat with JSON schema."""
+    """Call local fine-tuned Qwen router via Ollama /api/chat with fast JSON mode."""
     model_name = os.getenv("OLLAMA_ROUTER_MODEL", "dugout-router")
     base_url = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434").rstrip("/")
     payload = json.dumps(
         {
             "model": model_name,
             "messages": [
-                {"role": "system", "content": ROUTER_SYSTEM_PROMPT},
+                {"role": "system", "content": ROUTER_SYSTEM_PROMPT + "\n" + OLLAMA_JSON_GUIDE},
                 {"role": "user", "content": user_prompt},
             ],
             "stream": False,
-            "format": RouteDecision.model_json_schema(),
+            "format": "json",
             "keep_alive": "15m",
-            "options": {"temperature": 0, "num_ctx": 2048},
+            "options": {"temperature": 0, "num_ctx": 2048, "num_predict": 256},
         }
     ).encode("utf-8")
     req = urllib.request.Request(
@@ -138,7 +151,7 @@ def _route_with_ollama(user_prompt: str) -> RouteDecision:
         data=payload,
         headers={"Content-Type": "application/json"},
     )
-    with urllib.request.urlopen(req, timeout=120) as resp:
+    with urllib.request.urlopen(req, timeout=180) as resp:
         data = json.loads(resp.read().decode("utf-8"))
     content = data["message"]["content"]
     return RouteDecision.model_validate_json(content)
