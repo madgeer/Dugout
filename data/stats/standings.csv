@@ -29,10 +29,10 @@ La Liga,2026-27 Spanish LALIGA,9,Alavés,16,5,6,5,25,24,1,21,1.31,1.56,1.5,Lucas
 La Liga,2026-27 Spanish LALIGA,10,Racing Santander,16,6,3,7,25,36,-11,21,1.31,1.56,2.25,Yassir Zabiri - 13,Julen Agirrezabala
 La Liga,2026-27 Spanish LALIGA,11,Deportivo,16,4,7,5,20,24,-4,19,1.19,1.25,1.5,Pierre-Emerick Aubameyang - 7,Leo Román
 La Liga,2026-27 Spanish LALIGA,12,Osasuna,16,5,4,7,16,29,-13,19,1.19,1.0,1.81,Ante Budimir - 10,Sergio Herrera
-La Liga,2026-27 Spanish LALIGA,13,Rayo Vallecano,16,5,3,8,18,30,-12,18,1.12,1.12,1.88,Sergio Camello - 7,Emil Audero
-La Liga,2026-27 Spanish LALIGA,14,Espanyol,15,4,5,6,16,16,0,17,1.13,1.07,1.07,Roberto Fernández - 8,Ángel Fortuño
+La Liga,2026-27 Spanish LALIGA,13,Espanyol,16,4,6,6,17,17,0,18,1.12,1.06,1.06,Roberto Fernández - 8,Ángel Fortuño
+La Liga,2026-27 Spanish LALIGA,14,Rayo Vallecano,16,5,3,8,18,30,-12,18,1.12,1.12,1.88,Sergio Camello - 7,Emil Audero
 La Liga,2026-27 Spanish LALIGA,15,Valencia,16,4,5,7,15,23,-8,17,1.06,0.94,1.44,Arnaut Danjuma - 3,Stole Dimitrievski
-La Liga,2026-27 Spanish LALIGA,16,Celta Vigo,15,2,7,6,13,18,-5,13,0.87,0.87,1.2,Ferran Jutglà - 3,Andrei Radu
+La Liga,2026-27 Spanish LALIGA,16,Celta Vigo,16,2,8,6,14,19,-5,14,0.88,0.88,1.19,Ferran Jutglà - 3,Andrei Radu
 La Liga,2026-27 Spanish LALIGA,17,Levante,16,2,7,7,22,30,-8,13,0.81,1.38,1.88,Roger Brugué - 5,Mathew Ryan
 La Liga,2026-27 Spanish LALIGA,18,Getafe,16,3,4,9,8,26,-18,13,0.81,0.5,1.62,Martín Satriano - 3,David Soria
 La Liga,2026-27 Spanish LALIGA,19,Elche,16,2,6,8,17,26,-9,12,0.75,1.06,1.62,Fer Niño - 6,Matías Dituro
@@ -60,13 +60,13 @@ Premier League,2026-27 English Premier League,2,Manchester City,15,8,4,3,30,20,1
 Premier League,2026-27 English Premier League,3,Brighton & Hove Albion,15,8,3,4,28,11,17,27,1.8,1.87,0.73,Pascal Gross - 5,Bart Verbruggen
 Premier League,2026-27 English Premier League,4,Liverpool,15,7,5,3,21,15,6,26,1.73,1.4,1.0,Alexander Isak - 7,Alisson Becker
 Premier League,2026-27 English Premier League,5,Brentford,15,6,7,2,28,13,15,25,1.67,1.87,0.87,Keane Lewis-Potter - 5,Caoimhín Kelleher
-Premier League,2026-27 English Premier League,6,Leeds United,15,6,6,3,19,12,7,24,1.6,1.27,0.8,Dominic Calvert-Lewin - 7,James Trafford
-Premier League,2026-27 English Premier League,7,Chelsea,15,7,2,6,30,27,3,23,1.53,2.0,1.8,Morgan Rogers - 6,Emiliano Martínez
-Premier League,2026-27 English Premier League,8,Aston Villa,15,5,7,3,27,23,4,22,1.47,1.8,1.53,Nicolas Jackson - 9,Zion Suzuki
-Premier League,2026-27 English Premier League,9,Newcastle United,15,6,4,5,21,20,1,22,1.47,1.4,1.33,Harvey Barnes - 6,Lukás Hornícek
-Premier League,2026-27 English Premier League,10,AFC Bournemouth,15,6,4,5,21,21,0,22,1.47,1.4,1.4,Evanilson - 6,Djordje Petrovic
-Premier League,2026-27 English Premier League,11,Hull City,14,5,6,3,19,14,5,21,1.5,1.36,1.0,Oliver McBurnie - 6,Konstantinos Tzolakis
-Premier League,2026-27 English Premier League,12,Tottenham Hotspur,14,5,5,4,16,13,3,20,1.43,1.14,0.93,James Maddison - 3,Antonín Kinsky
+Premier League,2026-27 English Premier League,6,Hull City,15,6,6,3,21,14,7,24,1.6,1.4,0.93,Oliver McBurnie - 6,Konstantinos Tzolakis
+Premier League,2026-27 English Premier League,7,Leeds United,15,6,6,3,19,12,7,24,1.6,1.27,0.8,Dominic Calvert-Lewin - 7,James Trafford
+Premier League,2026-27 English Premier League,8,Chelsea,15,7,2,6,30,27,3,23,1.53,2.0,1.8,Morgan Rogers - 6,Emiliano Martínez
+Premier League,2026-27 English Premier League,9,Aston Villa,15,5,7,3,27,23,4,22,1.47,1.8,1.53,Nicolas Jackson - 9,Zion Suzuki
+Premier League,2026-27 English Premier League,10,Newcastle United,15,6,4,5,21,20,1,22,1.47,1.4,1.33,Harvey Barnes - 6,Lukás Hornícek
+Premier League,2026-27 English Premier League,11,AFC Bournemouth,15,6,4,5,21,21,0,22,1.47,1.4,1.4,Evanilson - 6,Djordje Petrovic
+Premier League,2026-27 English Premier League,12,Tottenham Hotspur,15,5,5,5,16,15,1,20,1.33,1.07,1.0,James Maddison - 3,Antonín Kinsky
 Premier League,2026-27 English Premier League,13,Everton,15,4,6,5,17,21,-4,18,1.2,1.13,1.4,Thierno Barry - 7,Jordan Pickford
 Premier League,2026-27 English Premier League,14,Nottingham Forest,15,3,6,6,15,20,-5,15,1.0,1.0,1.33,Liam Delap - 4,Matz Sels
 Premier League,2026-27 English Premier League,15,Coventry City,15,5,0,10,16,33,-17,15,1.0,1.07,2.2,Jack Rudoni - 4,Carl Rushworth
@@ -81,14 +81,14 @@ Serie A,2026-27 Italian Serie A,3,AC Milan,15,10,4,1,31,15,16,34,2.27,2.07,1.0,A
 Serie A,2026-27 Italian Serie A,4,AS Roma,15,10,3,2,41,14,27,33,2.2,2.73,0.93,Donyell Malen - 14,Mile Svilar
 Serie A,2026-27 Italian Serie A,5,Como,15,10,2,3,25,13,12,32,2.13,1.67,0.87,Tasos Douvikas - 7,Jean Butez
 Serie A,2026-27 Italian Serie A,6,Frosinone,15,8,3,4,35,26,9,27,1.8,2.33,1.73,Antonio Raimondo - 8,Lorenzo Palmisani
-Serie A,2026-27 Italian Serie A,7,Juventus,14,7,3,4,23,15,8,24,1.71,1.64,1.07,Bremer - 3,Guglielmo Vicario
+Serie A,2026-27 Italian Serie A,7,Juventus,15,7,3,5,24,17,7,24,1.6,1.6,1.13,Bremer - 3,Guglielmo Vicario
 Serie A,2026-27 Italian Serie A,8,Bologna,15,6,4,5,19,17,2,22,1.47,1.27,1.13,Federico Bernardeschi - 3,Lukasz Skorupski
-Serie A,2026-27 Italian Serie A,9,Napoli,15,5,5,5,20,16,4,20,1.33,1.33,1.07,Kevin De Bruyne - 4,Vanja Milinkovic-Savic
-Serie A,2026-27 Italian Serie A,10,Atalanta,14,5,4,5,25,27,-2,19,1.36,1.79,1.93,Nikola Krstovic - 9,Marco Carnesecchi
-Serie A,2026-27 Italian Serie A,11,Genoa,14,5,2,7,15,22,-7,17,1.21,1.07,1.57,Milutin Osmajic - 6,Justin Bijlow
+Serie A,2026-27 Italian Serie A,9,Atalanta,15,6,4,5,28,27,1,22,1.47,1.87,1.8,Nikola Krstovic - 9,Marco Carnesecchi
+Serie A,2026-27 Italian Serie A,10,Napoli,15,5,5,5,20,16,4,20,1.33,1.33,1.07,Kevin De Bruyne - 4,Vanja Milinkovic-Savic
+Serie A,2026-27 Italian Serie A,11,Genoa,15,5,2,8,15,25,-10,17,1.13,1.0,1.67,Milutin Osmajic - 6,Justin Bijlow
 Serie A,2026-27 Italian Serie A,12,Cagliari,15,5,2,8,11,21,-10,17,1.13,0.73,1.4,Daniel Maldini - 5,Elia Caprile
 Serie A,2026-27 Italian Serie A,13,Torino,15,4,4,7,21,25,-4,16,1.07,1.4,1.67,Ché Adams - 6,Lucas Perri
-Serie A,2026-27 Italian Serie A,14,Monza,14,4,1,9,22,29,-7,13,0.93,1.57,2.07,Gustavo Varela - 12,Noel Törnqvist
+Serie A,2026-27 Italian Serie A,14,Monza,15,5,1,9,24,30,-6,16,1.07,1.6,2.0,Gustavo Varela - 12,Noel Törnqvist
 Serie A,2026-27 Italian Serie A,15,Lecce,15,4,1,10,14,28,-14,13,0.87,0.93,1.87,Tiago Gabriel - 2,Wladimiro Falcone
 Serie A,2026-27 Italian Serie A,16,Fiorentina,15,3,3,9,20,31,-11,12,0.8,1.33,2.07,Mateo Pellegrino - 6,David de Gea
 Serie A,2026-27 Italian Serie A,17,Sassuolo,15,3,3,9,18,33,-15,12,0.8,1.2,2.2,Vasilije Adzic - 3,Arijanet Muric
